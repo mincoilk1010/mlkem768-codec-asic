@@ -1,32 +1,12 @@
 `timescale 1ns / 1ps
-//////////////////////////////////////////////////////////////////////////////////
-// Company: 
-// Engineer: 
-// 
-// Create Date: 11/19/2026 01:19:35 PM
-// Design Name: 
-// Module Name: tb_decompress
-// Project Name: 
-// Target Devices: 
-// Tool Versions: 
-// Description: 
-// 
-// Dependencies: 
-// 
-// Revision:
-// Revision 0.01 - File Created
-// Additional Comments:
-// 
-//////////////////////////////////////////////////////////////////////////////////
-
 
 module tb_decompress();
   localparam N = 2+16+1024;
 
   logic clk;
-  logic [9:0]  byte_in;
+  logic [9:0]  data_in;
   logic [3:0]  d;
-  logic [11:0] byte_out;
+  logic [11:0] data_out;
   
   logic [9:0] in_test   [0:N-1];
   logic [11:0] exp_test [0:N-1];
@@ -36,7 +16,7 @@ module tb_decompress();
   task automatic driver();
     for (int n = 0; n < N; n++) begin
       @(posedge clk);
-      byte_in = in_test[i];
+      data_in = in_test[i];
       if (i < 2)
         d = 1;
       else if (i < 18)
@@ -56,13 +36,13 @@ module tb_decompress();
       @(negedge clk);
       #1;
 
-      if (byte_out === exp_test[i_prev]) begin
+      if (data_out === exp_test[i_prev]) begin
         pass_count++;
       end
       else begin
         fail_count++;
         $display("[FAIL] Vector: %0d, d: %0d, Input: %03h, Expected: %03h, Actual: %03h",
-                 i_prev, d, byte_in, exp_test[i_prev], byte_out);
+                 i_prev, d, data_in, exp_test[i_prev], data_out);
       end
 
       i_prev = i;
@@ -83,9 +63,9 @@ module tb_decompress();
   end
 
   decompress u_dut (
-    .byte_in (byte_in),
+    .data_in (data_in),
     .d       (d),
-    .byte_out(byte_out)
+    .data_out(data_out)
   );
   
   initial begin
