@@ -1,7 +1,7 @@
 `timescale 1ns/1ps
 module mlkem_word_packer (
     input wire clk,
-    input wire arstn,
+    input wire rstn,
 
     input wire i_valid,
     output logic o_ready,
@@ -44,8 +44,8 @@ module mlkem_word_packer (
     wire [5:0]  cnt_next = cnt + 6'(d_bits);
     wire full = (cnt_next >= 6'd32);
 
-    always_ff @(posedge clk or negedge arstn) begin
-        if(~arstn) begin
+    always_ff @(posedge clk) begin
+        if(~rstn) begin
             acc <= '0;
             cnt <= '0;
             out_v    <= 1'b0;        

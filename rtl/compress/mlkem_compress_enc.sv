@@ -2,7 +2,7 @@
 
 module mlkem_compress_enc (
     input wire clk,
-    input wire arstn,
+    input wire rstn,
 
     input wire i_coef_valid,
     output logic o_coef_ready,
@@ -38,7 +38,7 @@ module mlkem_compress_enc (
     //agorithm 5 + 3
     mlkem_word_packer u_packer (
         .clk     (clk),
-        .arstn   (arstn),
+        .rstn   (rstn),
         .i_valid (i_coef_valid),
         .o_ready (o_coef_ready),
         .i_data  (c_data),
@@ -51,8 +51,8 @@ module mlkem_compress_enc (
     );
 
     //err_range + err_proto logic
-    always_ff @(posedge clk or negedge arstn) begin
-        if (~arstn) begin
+    always_ff @(posedge clk) begin
+        if (~rstn) begin
             first       <= 1'b1;
             d_lat       <= 2'd0;
             coef_cnt    <= 8'd0;
