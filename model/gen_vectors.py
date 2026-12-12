@@ -7,6 +7,8 @@ Tạo trong thư mục ra:
   tb_coef.hex   mọi hệ số x của mọi đa thức nối nhau, 1 hệ số 12 bit/dòng (3 chữ số hex)
   tb_dsel.hex   1 dòng/đa thức: 0 -> d=1, 1 -> d=4, 2 -> d=10
   tb_word.hex   mọi từ 32 bit mong đợi nối nhau, 1 từ/dòng (8 chữ số hex)
+  tb_dec.hex    hệ số mong đợi ở đầu ra đường giải nén: Decompress(ByteDecode(từ)), 1 hệ số/dòng
+  tb_exact.hex  1 dòng/đa thức: 1 nếu loopback phải trả về đúng hệ số đầu vào (x = Decompress(y)), 0 nếu không
   tb_params.vh  localparam NPOLY / NCOEF / NWORDS cho testbench
   vectors/poly_d<d>_<idx>.coef.hex / .word.hex   định dạng theo interface_chung mục 6
 """
@@ -84,6 +86,19 @@ def selfcheck_pack():
     assert head([1, 2, 3, 4], 10)[:5] == bytes([0x01, 0x08, 0x30, 0x00, 0x01])
 
 
+def decode_poly(W, d):
+    """Đường giải nén: BytesToBits (Alg 4) + ByteDecode_d (Alg 6, d < 12) + Decompress_d."""
+    B = b"".join(w.to_bytes(4, "little") for w in W)
+    bits = []
+    for byte in B:                                   # Alg 4
+        C = byte
+        for _ in range(8):
+            bits.append(C % 2)
+            C //= 2
+    F = [sum(bits[i * d + j] << j for j in range(d)) for i in range(256)]   # Alg 6
+    return [decompress(y, d) for y in F]
+
+
 # ----------------------------------------------------------------------------
 # Toàn bộ đường nén: x -> compress -> đóng gói -> từ 32 bit
 # ----------------------------------------------------------------------------
@@ -131,13 +146,20 @@ def main(outdir):
     polys = build_polys()
     os.makedirs(os.path.join(outdir, "vectors"), exist_ok=True)
 
-    coefs, dsel, words = [], [], []
+    coefs, dsel, words, dec, exact = [], [], [], [], []
     for idx, (d, X, tag) in enumerate(polys):
         W = encode_poly(X, d)
         assert len(W) == 8 * d
+        D = decode_poly(W, d)
+        assert D == [decompress(compress(x, d), d) for x in X]   # giải nén(nén(x)) = Decompress(Compress(x))
+        is_exact = tag in ("spec", "rndy")                         # x đã là ảnh của Decompress
+        if is_exact:
+            assert D == X
         coefs += X
         dsel.append(SEL_OF_D[d])
         words += W
+        dec += D
+        exact.append(1 if is_exact else 0)
         stem = os.path.join(outdir, "vectors", f"poly_d{d}_{idx:04d}")
         with open(stem + ".coef.hex", "w") as f:
             f.write("".join(f"{x:03x}\n" for x in X))
@@ -150,6 +172,10 @@ def main(outdir):
         f.write("".join(f"{s:x}\n" for s in dsel))
     with open(os.path.join(outdir, "tb_word.hex"), "w") as f:
         f.write("".join(f"{w:08x}\n" for w in words))
+    with open(os.path.join(outdir, "tb_dec.hex"), "w") as f:
+        f.write("".join(f"{x:03x}\n" for x in dec))
+    with open(os.path.join(outdir, "tb_exact.hex"), "w") as f:
+        f.write("".join(f"{e:x}\n" for e in exact))
     with open(os.path.join(outdir, "tb_params.vh"), "w") as f:
         f.write(f"localparam integer NPOLY  = {len(polys)};\n")
         f.write(f"localparam integer NCOEF  = {len(coefs)};\n")
