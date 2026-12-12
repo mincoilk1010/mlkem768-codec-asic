@@ -70,5 +70,4 @@ ciphertext_decoder ciphertext_dec (
     .err_proto(dec_err_proto)
 );
 
-
 endmodule
