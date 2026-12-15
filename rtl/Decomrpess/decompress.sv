@@ -23,6 +23,10 @@ module decompress(
         tmp = data_in * 22'd3329 + 22'd512;
         data_out = tmp[21:10]; 
       end 
+      default: begin
+        tmp = 22'd0;
+        data_out = 12'd0;
+      end
     endcase
   end
   

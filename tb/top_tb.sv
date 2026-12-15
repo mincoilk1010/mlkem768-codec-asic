@@ -2,6 +2,7 @@
 //============================================================================
 // tb_top : testbench tổng cho module `top`
 //          (mlkem_compress_enc  +  ciphertext_decoder)
+//          Reset của cả hai bên: ĐỒNG BỘ, tích cực mức thấp (rst_n).
 //
 // Dùng vector sinh từ gen_vectors.py (tb_coef / tb_dsel / tb_word / tb_dec /
 // tb_exact .hex và tb_params.vh).
@@ -14,12 +15,20 @@
 //                 (x = Decompress(y)) hệ số ra phải bằng đúng hệ số vào.
 //  Mỗi pha chạy với valid/ready ngẫu nhiên nhiều mức.
 //  Test lỗi có định hướng: ENC (4 test), DEC (3 test).
+//  Test RESET GIỮA CHỪNG (spec mục 4: hủy đa thức đang xử lý, xóa dữ liệu và
+//  bộ đệm, valid = 0, cờ lỗi sticky chỉ xóa bằng reset):
+//    - ENC (2 test) và DEC (2 test): reset 2 chu kỳ khi đang giữa đa thức và có
+//      dữ liệu đầu ra đang chờ; sau reset valid phải = 0, cờ lỗi = 0, rồi một
+//      đa thức đầy đủ gửi ngay sau đó phải ra đúng golden (không sót dữ liệu cũ).
+//    - Giữa luồng (ENC, DEC, LOOPBACK): reset 2 chu kỳ khi luồng ngẫu nhiên đang
+//      chạy, rồi chạy lại toàn bộ tập vector KHÔNG reset thêm.
+//    - Kiểm reset THẬT SỰ đồng bộ: xung nhiễu rst_n = 0 ngắn (không chứa cạnh lên clock nào)
+//      không được xóa cờ lỗi/dữ liệu. Nếu RTL còn `or negedge arstn` thì test này báo lỗi.
 //  Kiểm thêm: valid giữ ổn định tới khi được nhận, không có X, không dư dữ liệu.
 //
 // Giả định về ciphertext_decoder (theo interface_chung): d_sel được lấy mẫu ở
 // beat đầu và giữ cả đa thức; last ở từ cuối; đầu ra có last ở hệ số thứ 256;
-// err_proto bật khi last sai vị trí hoặc d_sel = 3. Nếu B định nghĩa khác,
-// chỉnh các test lỗi DEC.
+// err_proto bật khi last sai vị trí hoặc d_sel = 3.
 //
 // Vivado: nhớ `run all` (mặc định xsim chỉ chạy 1000 ns) và add thư mục chứa
 // tb_params.vh vào include path.
@@ -29,9 +38,12 @@ module top_tb;
     `include "tb_params.vh"            // NPOLY, NCOEF, NWORDS
 
     localparam integer CLK_PERIOD = 10;
+    // 1: xung nhiễu rst_n ngắn (không chứa cạnh clock nào) KHÔNG được làm reset module
+    //    (kiểm reset thật sự đồng bộ). Đặt 0 nếu chỉ muốn in cảnh báo.
+    localparam integer STRICT_SYNC_RESET = 1;
 
     // Thư mục chứa các file .hex. Sửa cho khớp máy bạn, hoặc truyền +VEC_DIR=...
-    string vec_dir = "/home/minh-bui/Desktop/doan2/model/vec";
+    string vec_dir = "/home/minh-bui/Desktop/doan2/model/vec/";
 
     //------------------------------------------------------------------------
     // Clock, reset, điều khiển chung
@@ -40,7 +52,7 @@ module top_tb;
     always #(CLK_PERIOD/2) clk = ~clk;
 
     reg     rst_n;
-    // mode: 0 rảnh | 1 ENC | 2 DEC | 3 LOOPBACK | 4 lỗi ENC (lái tay) | 5 lỗi DEC (lái tay)
+    // mode: 0 rảnh | 1 ENC | 2 DEC | 3 LOOPBACK | 4 lỗi/reset ENC (lái tay) | 5 lỗi/reset DEC (lái tay)
     integer mode;
     integer p_in;            // xác suất (%) valid của bộ lái ngẫu nhiên
     integer p_out;           // xác suất (%) ready của bộ thu ngẫu nhiên
@@ -92,11 +104,13 @@ module top_tb;
     reg        ddrv_valid = 1'b0;   reg [31:0] ddrv_data = 32'd0;
     reg        ddrv_last  = 1'b0;   reg [1:0]  ddrv_dsel = 2'd0;
     reg        drdy_rand  = 1'b0;
-    // nguồn lái tay (test lỗi)
+    // nguồn lái tay (test lỗi, test reset)
     reg        man_ev  = 1'b0;      reg [11:0] man_ed  = 12'd0;
     reg        man_el  = 1'b0;      reg [1:0]  man_eds = 2'd0;
     reg        man_dv  = 1'b0;      reg [31:0] man_dd  = 32'd0;
     reg        man_dl  = 1'b0;      reg [1:0]  man_dds = 2'd0;
+    reg        man_er  = 1'b1;      // ready phía từ 32 bit của đường nén (lái tay)
+    reg        man_dr  = 1'b1;      // ready phía hệ số của đường giải nén (lái tay)
 
     // chỉ số đa thức của luồng từ đường nén (dùng để suy ra d_sel cho loopback)
     integer ewi, ewp, ewk;
@@ -108,7 +122,7 @@ module top_tb;
     wire        enc_s_coef_last  = (mode == 4) ? man_el  : edrv_last;
     wire [1:0]  enc_s_d_sel      = (mode == 4) ? man_eds : edrv_dsel;
     wire        enc_m_word_ready = (mode == 3) ? dec_s_word_ready :
-                                   (mode == 4) ? 1'b1 : erdy_rand;
+                                   (mode == 4) ? man_er : erdy_rand;
 
     wire        dec_s_word_valid = (mode == 3) ? enc_m_word_valid :
                                    (mode == 5) ? man_dv : ddrv_valid;
@@ -118,7 +132,7 @@ module top_tb;
                                    (mode == 5) ? man_dl : ddrv_last;
     wire [1:0]  dec_s_d_sel      = (mode == 3) ? lb_dsel :
                                    (mode == 5) ? man_dds : ddrv_dsel;
-    wire        dec_m_coef_ready = (mode == 5) ? 1'b1 : drdy_rand;
+    wire        dec_m_coef_ready = (mode == 5) ? man_dr : drdy_rand;
 
     //------------------------------------------------------------------------
     // DUT
@@ -304,7 +318,7 @@ module top_tb;
     reg        epv = 1'b0, epr = 1'b0, epl = 1'b0;   reg [31:0] epd = 32'd0;
     reg        dpv = 1'b0, dpr = 1'b0, dpl = 1'b0;   reg [11:0] dpd = 12'd0;
     always @(posedge clk) begin : hs_check
-        if (mode != 0) begin
+        if ((mode != 0) && rst_n) begin
             if (epv && !epr) begin
                 if (!enc_m_word_valid) begin
                     errs = errs + 1;
@@ -332,24 +346,40 @@ module top_tb;
                 if (errs <= 20) $display("[%0t] LOI: DEC co X tren dau ra khi valid", $time);
             end
         end
-        epv <= (mode != 0) ? enc_m_word_valid : 1'b0;
+        // đang reset (hoặc mode 0) thì xóa bộ nhớ trạng thái: valid được phép rơi vì reset
+        epv <= ((mode != 0) && rst_n) ? enc_m_word_valid : 1'b0;
         epr <= enc_m_word_ready;  epd <= enc_m_word_data;  epl <= enc_m_word_last;
-        dpv <= (mode != 0) ? dec_m_coef_valid : 1'b0;
+        dpv <= ((mode != 0) && rst_n) ? dec_m_coef_valid : 1'b0;
         dpr <= dec_m_coef_ready;  dpd <= dec_m_coef_data;  dpl <= dec_m_coef_last;
     end
 
-    // đếm đầu ra trong test lỗi
-    integer ew_cnt, ew_last, dw_cnt;
+    // đếm và ghi lại đầu ra trong các test lái tay (mode 4 và 5)
+    integer    ew_cnt, ew_last, dw_cnt;
+    reg [31:0] cap_w  [0:127];
+    reg        cap_wl [0:127];
+    reg [11:0] cap_c  [0:511];
+    reg        cap_cl [0:511];
     always @(posedge clk) begin
         if ((mode == 4) && enc_m_word_valid && enc_m_word_ready) begin
+            if (ew_cnt < 128) begin
+                cap_w[ew_cnt]  = enc_m_word_data;
+                cap_wl[ew_cnt] = enc_m_word_last;
+            end
             ew_cnt = ew_cnt + 1;
             if (enc_m_word_last) ew_last = ew_last + 1;
         end
-        if ((mode == 5) && dec_m_coef_valid && dec_m_coef_ready) dw_cnt = dw_cnt + 1;
+        if ((mode == 5) && dec_m_coef_valid && dec_m_coef_ready) begin
+            if (dw_cnt < 512) begin
+                cap_c[dw_cnt]  = dec_m_coef_data;
+                cap_cl[dw_cnt] = dec_m_coef_last;
+            end
+            dw_cnt = dw_cnt + 1;
+        end
     end
 
     //------------------------------------------------------------------------
     // Pha chạy ngẫu nhiên
+    //   do_rst = 1: reset 4 chu kỳ trước khi chạy; 0: chạy tiếp ngay sau một reset đã có
     //------------------------------------------------------------------------
     function phase_done(input integer m);
         begin
@@ -362,16 +392,21 @@ module top_tb;
         end
     endfunction
 
-    task run_phase(input integer m, input integer pin, input integer pout);
+    task run_phase_ex(input integer m, input integer pin, input integer pout, input integer do_rst);
         integer cyc, limit;
         reg     timed_out, bad;
+        string  mname;
         begin
+            mname     = (m == 1) ? "ENC" : (m == 2) ? "DEC" : "LOOPBACK";
             limit     = NCOEF * 60 + 20000;
             timed_out = 1'b0;
             @(negedge clk);
-            mode = 0;  rst_n = 1'b0;
-            repeat (4) @(negedge clk);
-            rst_n = 1'b1;
+            mode = 0;
+            if (do_rst != 0) begin
+                rst_n = 1'b0;
+                repeat (4) @(negedge clk);
+                rst_n = 1'b1;
+            end
             repeat (3) @(negedge clk);
             p_in = pin;  p_out = pout;  cyc = 0;
             mode = m;
@@ -404,14 +439,20 @@ module top_tb;
                          m, enc_err_range, enc_err_proto, dec_err_proto);
             end
             $display("mode %0d (%0s) p_in=%0d%% p_out=%0d%%: %0d tu, %0d he so, %0d chu ky",
-                     m, (m == 1) ? "ENC" : (m == 2) ? "DEC" : "LOOPBACK", pin, pout, ewi, dci, cyc);
+                     m, mname, pin, pout, ewi, dci, cyc);
             @(negedge clk);
             mode = 0;
         end
     endtask
 
+    task run_phase(input integer m, input integer pin, input integer pout);
+        begin
+            run_phase_ex(m, pin, pout, 1);
+        end
+    endtask
+
     //------------------------------------------------------------------------
-    // Lái tay (test lỗi)
+    // Lái tay
     //------------------------------------------------------------------------
     task send_enc_beat(input [11:0] x, input last, input [1:0] ds);
         begin
@@ -437,10 +478,11 @@ module top_tb;
         end
     endtask
 
+    // reset sạch 4 chu kỳ rồi vào mode m (dùng cho test lái tay)
     task reset_for(input integer m);
         begin
             @(negedge clk);
-            mode = m;  man_ev = 1'b0;  man_dv = 1'b0;
+            mode = m;  man_ev = 1'b0;  man_dv = 1'b0;  man_er = 1'b1;  man_dr = 1'b1;
             rst_n = 1'b0;
             repeat (4) @(negedge clk);
             rst_n = 1'b1;
@@ -449,6 +491,26 @@ module top_tb;
         end
     endtask
 
+    // Reset đồng bộ ĐÚNG 2 chu kỳ (mức tối thiểu của spec), đặt đồng thời với việc đổi mode.
+    // valid_ok = 1 nếu ngay sau cạnh clock đầu tiên có rst_n = 0, cả hai valid đầu ra đã về 0.
+    task pulse_reset(input integer new_mode, output reg valid_ok);
+        begin
+            @(negedge clk);
+            mode  = new_mode;
+            rst_n = 1'b0;
+            @(posedge clk);
+            #1;                                          // chờ NBA cập nhật xong
+            valid_ok = (enc_m_word_valid === 1'b0) && (dec_m_coef_valid === 1'b0);
+            @(negedge clk);
+            @(negedge clk);
+            rst_n = 1'b1;                                // rst_n = 0 qua đúng 2 cạnh lên
+            repeat (2) @(negedge clk);
+        end
+    endtask
+
+    //------------------------------------------------------------------------
+    // Test lỗi có định hướng (đầu ra luôn được nhận)
+    //------------------------------------------------------------------------
     // kind 1: x = 3329 | 2: last ở hệ số 100 | 3: d_sel = 3 | 4: thiếu last ở hệ số 256
     task err_test_enc(input integer kind);
         integer    i, nbeats, exp_words, exp_lasts;
@@ -536,6 +598,251 @@ module top_tb;
     endtask
 
     //------------------------------------------------------------------------
+    // Test RESET giữa chừng, lái tay
+    //   Đa thức dùng lại từ tập golden (3 đa thức đầu là vector của spec: d=1, d=4, d=10):
+    //     ENC: đa thức 2 (d=10): hệ số 512..767, từ mong đợi 40..119
+    //     DEC: đa thức 1 (d=4) : từ 8..39, hệ số mong đợi 256..511
+    //------------------------------------------------------------------------
+    // kind 1: dở một đa thức hợp lệ + còn từ đầu ra đang chờ
+    // kind 2: đã bật cả hai cờ lỗi (d_sel = 3 và x = 3329) -> sau reset cờ phải về 0
+    task reset_test_enc(input integer kind);
+        integer    i, w, nbad;
+        reg [1:0]  ds;
+        reg [11:0] x;
+        reg        v_ok, pend, pre_flags;
+        begin
+            reset_for(4);
+            man_er = 1'b0;                                   // giữ từ đầu ra lại trong bộ nén
+            ds = (kind == 2) ? 2'd3 : 2'd2;
+            for (i = 0; i < 4; i = i + 1) begin              // 4 hệ số d=10 = 40 bit: 1 từ đầy + 8 bit dư
+                x = coef_mem[512 + i];
+                if ((kind == 2) && (i == 1)) x = 12'd3329;
+                send_enc_beat(x, 1'b0, ds);
+            end
+            @(negedge clk);
+            man_ev = 1'b0;
+            repeat (4) @(posedge clk);
+            pend      = enc_m_word_valid;                    // thông tin: có từ đang chờ khi reset
+            pre_flags = enc_err_range && enc_err_proto;
+
+            pulse_reset(4, v_ok);                            // reset 2 chu kỳ, đang giữa đa thức
+
+            nbad = 0;
+            if (!v_ok)                    begin nbad = nbad + 1; $display("  valid khong ve 0 ngay sau reset"); end
+            if (enc_m_word_valid !== 1'b0) begin nbad = nbad + 1; $display("  valid con len sau reset"); end
+            if ((enc_err_range !== 1'b0) || (enc_err_proto !== 1'b0) || (dec_err_proto !== 1'b0)) begin
+                nbad = nbad + 1;  $display("  co loi khong ve 0 sau reset");
+            end
+
+            // gửi ngay một đa thức đầy đủ: không được sót dữ liệu của đa thức dở dang
+            man_er = 1'b1;  ew_cnt = 0;  ew_last = 0;
+            for (i = 0; i < 256; i = i + 1)
+                send_enc_beat(coef_mem[512 + i], (i == 255), 2'd2);
+            @(negedge clk);
+            man_ev = 1'b0;
+            repeat (400) @(posedge clk);
+
+            if (ew_cnt != 80) begin nbad = nbad + 1; $display("  so tu = %0d (can 80)", ew_cnt); end
+            if (ew_last != 1) begin nbad = nbad + 1; $display("  so tu last = %0d (can 1)", ew_last); end
+            for (w = 0; w < 80; w = w + 1) begin
+                if (cap_w[w] !== word_mem[40 + w]) begin
+                    nbad = nbad + 1;
+                    if (nbad <= 5) $display("  tu %0d: DUT=%08h, expected=%08h", w, cap_w[w], word_mem[40 + w]);
+                end
+                if (cap_wl[w] !== (w == 79)) nbad = nbad + 1;
+            end
+            if ((enc_err_range !== 1'b0) || (enc_err_proto !== 1'b0)) begin
+                nbad = nbad + 1;  $display("  co loi bat len tren da thuc hop le sau reset");
+            end
+
+            if (nbad == 0) $display("ok   test reset ENC %0d: tu cho khi reset=%b, co loi truoc reset=%b", kind, pend, pre_flags);
+            else begin
+                errs = errs + 1;
+                $display("LOI test reset ENC %0d: %0d vi pham", kind, nbad);
+            end
+            mode = 0;
+        end
+    endtask
+
+    // kind 1: dở một đa thức hợp lệ (5/32 từ của d=4), giữ hệ số đầu ra lại rồi reset
+    // kind 2: bộ giải nén đã bật err_proto (d_sel = 3) -> sau reset cờ phải về 0
+    task reset_test_dec(input integer kind);
+        integer   i, j, nbad;
+        reg       v_ok, stuck, hang, pend, pre_flag;
+        begin
+            reset_for(5);
+            hang = 1'b0;  pend = 1'b0;
+            if (kind == 1) begin
+                for (i = 0; i < 5; i = i + 1) begin
+                    send_dec_word(word_mem[8 + i], 1'b0, 2'd1, stuck);
+                    if (stuck) hang = 1'b1;
+                end
+                @(negedge clk);
+                man_dv = 1'b0;
+                man_dr = 1'b0;                               // giữ hệ số đầu ra lại
+                repeat (3) @(posedge clk);
+                pend = dec_m_coef_valid;
+            end else begin
+                for (i = 0; i < 8; i = i + 1) begin
+                    send_dec_word(32'h01234567 + i, (i == 7), 2'd3, stuck);
+                    if (stuck) hang = 1'b1;
+                end
+                @(negedge clk);
+                man_dv = 1'b0;
+                repeat (50) @(posedge clk);
+            end
+            pre_flag = dec_err_proto;
+
+            pulse_reset(5, v_ok);                            // reset 2 chu kỳ
+
+            nbad = 0;
+            if (hang)                      begin nbad = nbad + 1; $display("  bo giai ma khong nhan tu truoc reset"); end
+            if (!v_ok)                     begin nbad = nbad + 1; $display("  valid khong ve 0 ngay sau reset"); end
+            if (dec_m_coef_valid !== 1'b0) begin nbad = nbad + 1; $display("  valid con len sau reset"); end
+            if ((dec_err_proto !== 1'b0) || (enc_err_range !== 1'b0) || (enc_err_proto !== 1'b0)) begin
+                nbad = nbad + 1;  $display("  co loi khong ve 0 sau reset");
+            end
+
+            // gửi ngay một đa thức đầy đủ (d=4, 32 từ): phải ra đúng 256 hệ số, không sót dữ liệu cũ
+            man_dr = 1'b1;  dw_cnt = 0;
+            for (i = 0; i < 32; i = i + 1) begin
+                send_dec_word(word_mem[8 + i], (i == 31), 2'd1, stuck);
+                if (stuck) begin nbad = nbad + 1; $display("  bo giai ma khong nhan tu sau reset"); end
+            end
+            @(negedge clk);
+            man_dv = 1'b0;
+            repeat (600) @(posedge clk);
+
+            if (dw_cnt != 256) begin nbad = nbad + 1; $display("  so he so = %0d (can 256)", dw_cnt); end
+            for (j = 0; j < 256; j = j + 1) begin
+                if (cap_c[j] !== dec_mem[256 + j]) begin
+                    nbad = nbad + 1;
+                    if (nbad <= 5) $display("  he so %0d: DUT=%03h, expected=%03h", j, cap_c[j], dec_mem[256 + j]);
+                end
+                if (cap_cl[j] !== (j == 255)) nbad = nbad + 1;
+            end
+            if (dec_err_proto !== 1'b0) begin nbad = nbad + 1; $display("  err_proto bat len tren da thuc hop le sau reset"); end
+
+            if (nbad == 0) $display("ok   test reset DEC %0d: he so cho khi reset=%b, co loi truoc reset=%b", kind, pend, pre_flag);
+            else begin
+                errs = errs + 1;
+                $display("LOI test reset DEC %0d: %0d vi pham", kind, nbad);
+            end
+            mode = 0;
+        end
+    endtask
+
+    //------------------------------------------------------------------------
+    // Reset phải ĐỒNG BỘ: một xung nhiễu rst_n = 0 dài 2 ns, đặt giữa hai cạnh lên clock
+    // (không cạnh clock nào lấy mẫu được nó) thì module KHÔNG được bị reset.
+    //   which = 0: bộ nén  (cờ err_range đã bật + từ đầu ra đang chờ phải còn nguyên)
+    //   which = 1: bộ giải nén (cờ err_proto đã bật phải còn nguyên)
+    //   Nếu RTL còn reset bất đồng bộ (negedge), các cờ/valid sẽ bị xóa -> báo lỗi.
+    //------------------------------------------------------------------------
+    task glitch_test(input integer which);
+        integer i;
+        reg     stuck, pre_ok, ok;
+        begin
+            pre_ok = 1'b0;  ok = 1'b0;
+            if (which == 0) begin
+                reset_for(4);
+                man_er = 1'b0;                                   // giữ từ đầu ra lại
+                for (i = 0; i < 4; i = i + 1)
+                    send_enc_beat((i == 1) ? 12'd3329 : coef_mem[512 + i], 1'b0, 2'd2);
+                @(negedge clk);
+                man_ev = 1'b0;
+                repeat (4) @(posedge clk);
+                pre_ok = (enc_err_range === 1'b1) && (enc_m_word_valid === 1'b1);
+            end else begin
+                reset_for(5);
+                for (i = 0; i < 8; i = i + 1)
+                    send_dec_word(32'h01234567 + i, (i == 7), 2'd3, stuck);
+                @(negedge clk);
+                man_dv = 1'b0;
+                repeat (50) @(posedge clk);
+                pre_ok = (dec_err_proto === 1'b1);
+            end
+
+            // xung nhiễu: hạ rst_n 1 ns sau cạnh xuống, trả lại sau 2 ns, trước cạnh lên kế tiếp 2 ns
+            @(negedge clk);
+            #1;  rst_n = 1'b0;
+            #2;  rst_n = 1'b1;
+            @(posedge clk);
+            #1;
+            if (which == 0) ok = (enc_err_range === 1'b1) && (enc_m_word_valid === 1'b1);
+            else            ok = (dec_err_proto === 1'b1);
+
+            if (!pre_ok) begin
+                $display("     test reset dong bo %0s: KHONG KET LUAN (chua dat trang thai truoc nhieu)",
+                         (which == 0) ? "ENC" : "DEC");
+            end else if (ok) begin
+                $display("ok   test reset dong bo %0s: xung nhieu rst_n khong lam reset", (which == 0) ? "ENC" : "DEC");
+            end else if (STRICT_SYNC_RESET != 0) begin
+                errs = errs + 1;
+                $display("LOI test reset dong bo %0s: xung nhieu rst_n da xoa trang thai -> reset khong dong bo (negedge?)",
+                         (which == 0) ? "ENC" : "DEC");
+            end else begin
+                $display("CANH BAO test reset dong bo %0s: reset co ve khong dong bo", (which == 0) ? "ENC" : "DEC");
+            end
+            mode = 0;
+        end
+    endtask
+
+    //------------------------------------------------------------------------
+    // Test reset giữa luồng ngẫu nhiên
+    //   chạy mode m tới giữa một đa thức -> reset 2 chu kỳ khi bộ lái/bộ thu đang chạy
+    //   -> chạy lại TOÀN BỘ tập vector mà không reset thêm.
+    //------------------------------------------------------------------------
+    function midpoint(input integer m);
+        begin
+            case (m)
+                1:       midpoint = (ewi >= 1000) && (ewk > 2);
+                2:       midpoint = (dci >= 5000) && ((dci % 256) > 5);
+                3:       midpoint = (ewi >= 1000) && (ewk > 2) && (dci > 0);
+                default: midpoint = 1'b1;
+            endcase
+        end
+    endfunction
+
+    task midstream_reset(input integer m, input integer pin, input integer pout);
+        integer cyc, limit, errs_before;
+        reg     v_ok;
+        begin
+            errs_before = errs;
+            limit = NCOEF * 60 + 20000;
+            @(negedge clk);
+            mode = 0;  rst_n = 1'b0;
+            repeat (4) @(negedge clk);
+            rst_n = 1'b1;
+            repeat (3) @(negedge clk);
+            p_in = pin;  p_out = pout;  cyc = 0;
+            mode = m;
+            while (!midpoint(m) && (cyc < limit)) begin
+                @(posedge clk);
+                cyc = cyc + 1;
+            end
+            if (!midpoint(m)) begin
+                errs = errs + 1;
+                $display("LOI: reset giua luong mode %0d: khong den duoc giua luong (ewi=%0d, dci=%0d)", m, ewi, dci);
+            end else begin
+                $display("     reset giua luong mode %0d tai tu %0d (vi tri %0d trong da thuc), he so %0d", m, ewi, ewk, dci);
+                pulse_reset(0, v_ok);
+                if (!v_ok) begin
+                    errs = errs + 1;
+                    $display("LOI: reset giua luong mode %0d: valid khong ve 0 ngay sau reset", m);
+                end
+                if ((enc_err_range !== 1'b0) || (enc_err_proto !== 1'b0) || (dec_err_proto !== 1'b0)) begin
+                    errs = errs + 1;
+                    $display("LOI: reset giua luong mode %0d: co loi khong ve 0 sau reset", m);
+                end
+                run_phase_ex(m, pin, pout, 0);               // chạy lại toàn bộ, KHÔNG reset thêm
+            end
+            if (errs == errs_before) $display("ok   test reset giua luong mode %0d (p_in=%0d%% p_out=%0d%%)", m, pin, pout);
+            else                     $display("LOI test reset giua luong mode %0d", m);
+        end
+    endtask
+
+    //------------------------------------------------------------------------
     // Trình tự chạy
     //------------------------------------------------------------------------
     integer k;
@@ -560,6 +867,11 @@ module top_tb;
             $display("FAIL: khong doc duoc cac file .hex trong '%0s' (kiem tra vec_dir / +VEC_DIR)", vec_dir);
             $finish;
         end
+        // các test reset giả định 3 đa thức đầu là vector spec với d = 1, 4, 10
+        if ((dsel_mem[0] !== 2'd0) || (dsel_mem[1] !== 2'd1) || (dsel_mem[2] !== 2'd2)) begin
+            $display("FAIL: 3 da thuc dau khong phai d=1, 4, 10 - hay chay lai gen_vectors.py ban moi");
+            $finish;
+        end
         $display("=== tb_top: %0d da thuc, %0d he so, %0d tu, thu muc '%0s' ===", NPOLY, NCOEF, NWORDS, vec_dir);
 
         // 1) chỉ đường nén
@@ -581,6 +893,15 @@ module top_tb;
         // 4) test lỗi
         for (k = 1; k <= 4; k = k + 1) err_test_enc(k);
         for (k = 1; k <= 3; k = k + 1) err_test_dec(k);
+        // 5) reset giữa chừng
+        for (k = 1; k <= 2; k = k + 1) reset_test_enc(k);
+        for (k = 1; k <= 2; k = k + 1) reset_test_dec(k);
+        glitch_test(0);
+        glitch_test(1);
+        midstream_reset(1, 100, 100);
+        midstream_reset(2, 100, 100);
+        midstream_reset(3, 100, 100);
+        midstream_reset(3,  50,  50);
 
         $display("----------------------------------------------");
         if (errs == 0) $display("PASS: khong co loi");
