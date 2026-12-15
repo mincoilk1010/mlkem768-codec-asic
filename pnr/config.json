@@ -1,0 +1,18 @@
+{
+  "DESIGN_NAME": "top",
+  "PDK": "sky130A",
+  "USE_SLANG": true,
+  "VERILOG_FILES": [
+    "dir::../rtl/top.sv",
+    "dir::../rtl/compress/compress.sv",
+    "dir::../rtl/compress/mlkem_compress_enc.sv",
+    "dir::../rtl/compress/mlkem_word_packer.sv",
+    "dir::../rtl/decompress/decompress.sv",
+    "dir::../rtl/decompress/ciphertext_decoder.sv"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 25.0,
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 45,
+  "PL_TARGET_DENSITY_PCT": 55
+}
