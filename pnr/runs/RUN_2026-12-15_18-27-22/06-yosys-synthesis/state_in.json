@@ -1,0 +1,9 @@
+{
+    "json_h": "/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/05-yosys-jsonheader/top.h.json",
+    "metrics": {
+        "design__lint_error__count": 0,
+        "design__lint_timing_construct__count": 0,
+        "design__lint_warning__count": 451,
+        "design__inferred_latch__count": 0
+    }
+}

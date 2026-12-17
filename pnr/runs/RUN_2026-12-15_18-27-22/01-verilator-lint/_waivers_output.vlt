@@ -1,0 +1,911 @@
+// DESCRIPTION: Verilator output: Waivers generated with --waiver-output
+
+`verilator_config
+
+// Below are suggested waivers. You have three options:
+//   1. Fix the reason for the linter warning in the Verilog sources
+//   2. Keep the waiver permanently if you are sure it is okay
+//   3. Keep the waiver temporarily to suppress the output
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule TIMESCALEMOD -file "*/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v" -match "Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/minh-bui/Desktop/doan2/rtl/decompress/ciphertext_decoder.sv" -match "Operator SUB expects 32 or 9 bits on the RHS, but RHS's VARREF 'd_out' generates 4 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/minh-bui/Desktop/doan2/rtl/decompress/ciphertext_decoder.sv" -match "Operator SUB expects 9 bits on the RHS, but RHS's VARREF 'd_out' generates 4 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/minh-bui/Desktop/doan2/rtl/decompress/ciphertext_decoder.sv" -match "Operator GTE expects 9 bits on the RHS, but RHS's VARREF 'd_out' generates 4 bits.*"
+
+// lint_off -rule UNUSEDSIGNAL -file "*/home/minh-bui/Desktop/doan2/rtl/compress/compress.sv" -match "Bits of signal are not used: 'dividend'[43,32:0]*"
+
+// lint_off -rule UNUSEDSIGNAL -file "*/home/minh-bui/Desktop/doan2/rtl/decompress/decompress.sv" -match "Bits of signal are not used: 'tmp'[0]*"
+

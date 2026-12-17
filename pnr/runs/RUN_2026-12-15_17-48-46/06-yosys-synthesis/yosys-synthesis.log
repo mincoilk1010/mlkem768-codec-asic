@@ -1,0 +1,2010 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+
+1. Executing Liberty frontend: /home/minh-bui/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+[INFO] Using SDC file '/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_17-48-46/06-yosys-synthesis/synthesis.abc.sdc' for ABC…
+
+2. Executing SLANG frontend.
+Top level design units:
+    top
+
+Build succeeded: 0 errors, 0 warnings
+
+2.1. Executing UNDRIVEN pass. (resolve undriven signals)
+<suppressed ~108 debug messages>
+
+2.2. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\top.$168'.
+Found and cleaned up 1 empty switch in `\top.$162'.
+Found and cleaned up 1 empty switch in `\top.$153'.
+Found and cleaned up 1 empty switch in `\top.$145'.
+Found and cleaned up 1 empty switch in `\top.$143'.
+Found and cleaned up 1 empty switch in `\top.$135'.
+Found and cleaned up 1 empty switch in `\top.$133'.
+Found and cleaned up 1 empty switch in `\top.$112'.
+Found and cleaned up 1 empty switch in `\top.$103'.
+Found and cleaned up 1 empty switch in `\top.$75'.
+Found and cleaned up 1 empty switch in `\top.$66'.
+Found and cleaned up 1 empty switch in `\top.$43'.
+Found and cleaned up 1 empty switch in `\top.$19'.
+Found and cleaned up 1 empty switch in `\top.$9'.
+Found and cleaned up 1 empty switch in `\top.$7'.
+Found and cleaned up 1 empty switch in `\top.$5'.
+Cleaned up 16 empty switches.
+
+2.3. Executing TRIBUF pass.
+
+2.4. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $168 in module top.
+Marked 1 switch rules as full_case in process $162 in module top.
+Marked 4 switch rules as full_case in process $153 in module top.
+Marked 4 switch rules as full_case in process $145 in module top.
+Marked 1 switch rules as full_case in process $143 in module top.
+Marked 3 switch rules as full_case in process $135 in module top.
+Marked 1 switch rules as full_case in process $133 in module top.
+Marked 6 switch rules as full_case in process $112 in module top.
+Marked 1 switch rules as full_case in process $103 in module top.
+Marked 14 switch rules as full_case in process $75 in module top.
+Removed 1 dead cases from process $66 in module top.
+Marked 1 switch rules as full_case in process $66 in module top.
+Marked 6 switch rules as full_case in process $43 in module top.
+Marked 8 switch rules as full_case in process $19 in module top.
+Marked 1 switch rules as full_case in process $9 in module top.
+Marked 1 switch rules as full_case in process $7 in module top.
+Marked 1 switch rules as full_case in process $5 in module top.
+Removed a total of 1 dead cases.
+
+2.5. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 45 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.6. Executing PROC_INIT pass (extract init attributes).
+
+2.7. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~72 debug messages>
+
+2.8. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\top.$168'.
+     1/2: $ciphertext_dec.err_proto$173
+     2/2: $ciphertext_dec.err_proto$174
+Creating decoders for process `\top.$162'.
+     1/2: $ciphertext_dec.last_in_err$166
+     2/2: $ciphertext_dec.last_in_err$167
+Creating decoders for process `\top.$153'.
+     1/3: $ciphertext_dec.coef_count$157
+     2/3: $ciphertext_dec.coef_count$158
+     3/3: $ciphertext_dec.coef_count$159
+Creating decoders for process `\top.$145'.
+     1/3: $ciphertext_dec.word_count$150
+     2/3: $ciphertext_dec.word_count$151
+     3/3: $ciphertext_dec.word_count$152
+Creating decoders for process `\top.$143'.
+     1/1: $ciphertext_dec.word_max$144
+Creating decoders for process `\top.$135'.
+     1/2: $ciphertext_dec.coeff_valid$140
+     2/2: $ciphertext_dec.word_ready$137
+Creating decoders for process `\top.$133'.
+     1/1: $ciphertext_dec.shift_data_out$134
+Creating decoders for process `\top.$112'.
+     1/8: $ciphertext_dec.shift_count$126
+     2/8: $ciphertext_dec.shift_reg$125
+     3/8: $ciphertext_dec.shift_count$128
+     4/8: $ciphertext_dec.shift_reg$127
+     5/8: $ciphertext_dec.shift_count$130
+     6/8: $ciphertext_dec.shift_reg$129
+     7/8: $ciphertext_dec.shift_count$132
+     8/8: $ciphertext_dec.shift_reg$131
+Creating decoders for process `\top.$103'.
+     1/2: $ciphertext_dec.u_decompress.tmp$111
+     2/2: $ciphertext_dec.u_decompress.data_out$110
+Creating decoders for process `\top.$75'.
+     1/22: $ciphertext_dec.d_out$91
+     2/22: $ciphertext_dec.d_pending$90
+     3/22: $ciphertext_dec.out_active$89
+     4/22: $ciphertext_dec.d_out$94
+     5/22: $ciphertext_dec.d_pending$93
+     6/22: $ciphertext_dec.out_active$92
+     7/22: $ciphertext_dec.d_out$97
+     8/22: $ciphertext_dec.d_pending$96
+     9/22: $ciphertext_dec.out_active$95
+    10/22: $ciphertext_dec.d_out$83
+    11/22: $ciphertext_dec.out_active$82
+    12/22: $ciphertext_dec.d_out$86
+    13/22: $ciphertext_dec.d_pending$85
+    14/22: $ciphertext_dec.out_active$84
+    15/22: $ciphertext_dec.d_reg_temp$80
+    16/22: $ciphertext_dec.first$77
+    17/22: $ciphertext_dec.first$78
+    18/22: $ciphertext_dec.d_out$102
+    19/22: $ciphertext_dec.d_reg_temp$101
+    20/22: $ciphertext_dec.d_pending$100
+    21/22: $ciphertext_dec.out_active$99
+    22/22: $ciphertext_dec.first$98
+Creating decoders for process `\top.$66'.
+     1/2: $ciphertext_dec.d_sel_err$68
+     2/2: $ciphertext_dec.d$67
+Creating decoders for process `\top.$43'.
+     1/15: $compress_enc.o_err_proto$53
+     2/15: $compress_enc.o_err_range$50
+     3/15: $compress_enc.o_err_proto$46
+     4/15: $compress_enc.d_lat$48
+     5/15: $compress_enc.o_err_proto$47
+     6/15: $compress_enc.coef_cnt$60
+     7/15: $compress_enc.d_lat$59
+     8/15: $compress_enc.first$58
+     9/15: $compress_enc.o_err_proto$57
+    10/15: $compress_enc.o_err_range$56
+    11/15: $compress_enc.coef_cnt$65
+    12/15: $compress_enc.d_lat$64
+    13/15: $compress_enc.first$63
+    14/15: $compress_enc.o_err_proto$62
+    15/15: $compress_enc.o_err_range$61
+Creating decoders for process `\top.$19'.
+     1/18: $compress_enc.u_packer.cnt$30
+     2/18: $compress_enc.u_packer.acc$29
+     3/18: $compress_enc.u_packer.cnt$32
+     4/18: $compress_enc.u_packer.acc$31
+     5/18: $compress_enc.u_packer.out_d$26
+     6/18: $compress_enc.u_packer.out_last$25
+     7/18: $compress_enc.u_packer.out_v$24
+     8/18: $compress_enc.u_packer.out_d$37
+     9/18: $compress_enc.u_packer.out_last$36
+    10/18: $compress_enc.u_packer.out_v$35
+    11/18: $compress_enc.u_packer.cnt$34
+    12/18: $compress_enc.u_packer.acc$33
+    13/18: $compress_enc.u_packer.out_v$22
+    14/18: $compress_enc.u_packer.out_d$42
+    15/18: $compress_enc.u_packer.out_last$41
+    16/18: $compress_enc.u_packer.out_v$40
+    17/18: $compress_enc.u_packer.cnt$39
+    18/18: $compress_enc.u_packer.acc$38
+Creating decoders for process `\top.$9'.
+     1/2: $compress_enc.u_packer.c_mask$11
+     2/2: $compress_enc.u_packer.d_bits$10
+Creating decoders for process `\top.$7'.
+     1/1: $compress_enc.u_compress.o_data$8
+Creating decoders for process `\top.$5'.
+     1/1: $compress_enc.u_compress.sh$6
+
+2.9. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `\top.$168'.
+Removing empty process `top.$168'.
+Found and cleaned up 3 empty switches in `\top.$162'.
+Removing empty process `top.$162'.
+Found and cleaned up 5 empty switches in `\top.$153'.
+Removing empty process `top.$153'.
+Found and cleaned up 5 empty switches in `\top.$145'.
+Removing empty process `top.$145'.
+Found and cleaned up 1 empty switch in `\top.$143'.
+Removing empty process `top.$143'.
+Found and cleaned up 3 empty switches in `\top.$135'.
+Removing empty process `top.$135'.
+Found and cleaned up 1 empty switch in `\top.$133'.
+Removing empty process `top.$133'.
+Found and cleaned up 7 empty switches in `\top.$112'.
+Removing empty process `top.$112'.
+Found and cleaned up 1 empty switch in `\top.$103'.
+Removing empty process `top.$103'.
+Found and cleaned up 17 empty switches in `\top.$75'.
+Removing empty process `top.$75'.
+Found and cleaned up 1 empty switch in `\top.$66'.
+Removing empty process `top.$66'.
+Found and cleaned up 11 empty switches in `\top.$43'.
+Removing empty process `top.$43'.
+Found and cleaned up 11 empty switches in `\top.$19'.
+Removing empty process `top.$19'.
+Found and cleaned up 1 empty switch in `\top.$9'.
+Removing empty process `top.$9'.
+Found and cleaned up 1 empty switch in `\top.$7'.
+Removing empty process `top.$7'.
+Found and cleaned up 1 empty switch in `\top.$5'.
+Removing empty process `top.$5'.
+Cleaned up 72 empty switches.
+
+2.10. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~79 debug messages>
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \top
+
+3.2. Analyzing design hierarchy..
+Top module:  \top
+Removed 0 unused modules.
+Renaming module top to top.
+
+4. Executing ATTRMAP pass (move or copy attributes).
+
+5. Executing TRIBUF pass.
+
+6. Executing HIERARCHY pass (managing design hierarchy).
+
+6.1. Analyzing design hierarchy..
+Top module:  \top
+
+6.2. Analyzing design hierarchy..
+Top module:  \top
+Removed 0 unused modules.
+
+7. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+8. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+9. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+10. Executing PROC_INIT pass (extract init attributes).
+
+11. Executing PROC_ARST pass (detect async resets in processes).
+
+12. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+13. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+14. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+15. Executing PROC_DFF pass (convert process syncs to FFs).
+
+16. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+17. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+18. Executing CHECK pass (checking for obvious problems).
+Checking module top...
+Found and reported 0 problems.
+
+19. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+20. Executing FLATTEN pass (flatten design).
+
+21. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+22. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 12 unused cells and 293 unused wires.
+<suppressed ~14 debug messages>
+
+23. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+24. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 282 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 260 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 257 cells of `\top'.
+Finding duplicate cells in `\top'.
+<suppressed ~75 debug messages>
+Removed a total of 25 cells.
+
+25. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $procmux$262: \ciphertext_dec.d_pending -> 1'0
+      Replacing known input bits on port B of cell $procmux$165: \ciphertext_dec.out_active -> 1'1
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$105.
+    dead port 2/2 on $mux $procmux$108.
+    dead port 2/2 on $mux $procmux$115.
+    dead port 2/2 on $mux $procmux$12.
+    dead port 2/2 on $mux $procmux$122.
+    dead port 2/2 on $mux $procmux$145.
+    dead port 1/2 on $mux $procmux$148.
+    dead port 2/2 on $mux $procmux$151.
+    dead port 2/2 on $mux $procmux$156.
+    dead port 1/2 on $mux $procmux$159.
+    dead port 2/2 on $mux $procmux$162.
+    dead port 2/2 on $mux $procmux$167.
+    dead port 1/2 on $mux $procmux$170.
+    dead port 2/2 on $mux $procmux$173.
+    dead port 1/2 on $mux $procmux$179.
+    dead port 2/2 on $mux $procmux$182.
+    dead port 1/2 on $mux $procmux$188.
+    dead port 2/2 on $mux $procmux$191.
+    dead port 1/2 on $mux $procmux$197.
+    dead port 2/2 on $mux $procmux$20.
+    dead port 2/2 on $mux $procmux$200.
+    dead port 2/2 on $mux $procmux$208.
+    dead port 2/2 on $mux $procmux$216.
+    dead port 2/2 on $mux $procmux$224.
+    dead port 2/2 on $mux $procmux$23.
+    dead port 1/2 on $mux $procmux$231.
+    dead port 2/2 on $mux $procmux$233.
+    dead port 2/2 on $mux $procmux$236.
+    dead port 1/2 on $mux $procmux$243.
+    dead port 2/2 on $mux $procmux$245.
+    dead port 2/2 on $mux $procmux$248.
+    dead port 2/2 on $mux $procmux$255.
+    dead port 2/2 on $mux $procmux$258.
+    dead port 2/2 on $mux $procmux$264.
+    dead port 2/2 on $mux $procmux$267.
+    dead port 2/2 on $mux $procmux$274.
+    dead port 2/2 on $mux $procmux$277.
+    dead port 2/2 on $mux $procmux$283.
+    dead port 1/2 on $mux $procmux$288.
+    dead port 2/2 on $mux $procmux$29.
+    dead port 2/2 on $mux $procmux$291.
+    dead port 2/2 on $mux $procmux$298.
+    dead port 2/2 on $mux $procmux$329.
+    dead port 2/2 on $mux $procmux$332.
+    dead port 2/2 on $mux $procmux$337.
+    dead port 2/2 on $mux $procmux$340.
+    dead port 2/2 on $mux $procmux$344.
+    dead port 2/2 on $mux $procmux$346.
+    dead port 2/2 on $mux $procmux$349.
+    dead port 2/2 on $mux $procmux$354.
+    dead port 2/2 on $mux $procmux$357.
+    dead port 2/2 on $mux $procmux$362.
+    dead port 2/2 on $mux $procmux$365.
+    dead port 2/2 on $mux $procmux$371.
+    dead port 2/2 on $mux $procmux$377.
+    dead port 2/2 on $mux $procmux$38.
+    dead port 2/2 on $mux $procmux$383.
+    dead port 2/2 on $mux $procmux$389.
+    dead port 2/2 on $mux $procmux$395.
+    dead port 2/2 on $mux $procmux$4.
+    dead port 2/2 on $mux $procmux$41.
+    dead port 1/2 on $mux $procmux$421.
+    dead port 2/2 on $mux $procmux$423.
+    dead port 2/2 on $mux $procmux$426.
+    dead port 1/2 on $mux $procmux$432.
+    dead port 2/2 on $mux $procmux$434.
+    dead port 2/2 on $mux $procmux$437.
+    dead port 2/2 on $mux $procmux$443.
+    dead port 2/2 on $mux $procmux$446.
+    dead port 2/2 on $mux $procmux$452.
+    dead port 2/2 on $mux $procmux$455.
+    dead port 2/2 on $mux $procmux$459.
+    dead port 2/2 on $mux $procmux$462.
+    dead port 2/2 on $mux $procmux$466.
+    dead port 2/2 on $mux $procmux$469.
+    dead port 2/2 on $mux $procmux$47.
+    dead port 2/2 on $mux $procmux$473.
+    dead port 2/2 on $mux $procmux$476.
+    dead port 2/2 on $mux $procmux$483.
+    dead port 2/2 on $mux $procmux$490.
+    dead port 2/2 on $mux $procmux$497.
+    dead port 2/2 on $mux $procmux$504.
+    dead port 2/2 on $mux $procmux$511.
+    dead port 2/2 on $mux $procmux$516.
+    dead port 1/2 on $mux $procmux$71.
+    dead port 1/2 on $mux $procmux$74.
+    dead port 2/2 on $mux $procmux$77.
+    dead port 1/2 on $mux $procmux$82.
+    dead port 1/2 on $mux $procmux$85.
+    dead port 2/2 on $mux $procmux$88.
+    dead port 1/2 on $mux $procmux$95.
+    dead port 2/2 on $mux $procmux$98.
+Removed 92 multiplexer ports.
+<suppressed ~222 debug messages>
+
+26. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+  Optimizing cells in module \top.
+Performed a total of 2 changes.
+
+27. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 163 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 162 cells of `\top'.
+Finding duplicate cells in `\top'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+28. Executing OPT_DFF pass (perform DFF optimizations).
+
+29. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 119 unused wires.
+<suppressed ~1 debug messages>
+
+30. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+31. Rerunning OPT passes. (Maybe there is more to do…)
+
+32. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~125 debug messages>
+
+33. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+34. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 162 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+35. Executing OPT_DFF pass (perform DFF optimizations).
+
+36. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+37. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+38. Executing FSM pass (extract and optimize FSM).
+
+38.1. Executing FSM_DETECT pass (finding FSMs in design).
+Not marking top.ciphertext_dec.d_reg_temp as FSM state register:
+    Users of register don't seem to benefit from recoding.
+
+38.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+38.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+38.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+38.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+38.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+38.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+38.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+39. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+40. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 162 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+41. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~125 debug messages>
+
+42. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+43. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 162 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+44. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $driver$compress_enc.u_packer.out_v ($dff) from module top (D = $compress_enc.u_packer.out_v$35, Q = \compress_enc.u_packer.out_v, rval = 1'0).
+Adding SRST signal on $driver$compress_enc.u_packer.out_last ($dff) from module top (D = $compress_enc.u_packer.out_last$36, Q = \compress_enc.u_packer.out_last, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$557 ($sdff) from module top (D = \enc_s_coef_last, Q = \compress_enc.u_packer.out_last).
+Adding SRST signal on $driver$compress_enc.u_packer.out_d ($dff) from module top (D = $compress_enc.u_packer.out_d$37, Q = \compress_enc.u_packer.out_d, rval = 0).
+Adding EN signal on $auto$ff.cc:337:slice$561 ($sdff) from module top (D = \compress_enc.u_packer.acc_next [31:0], Q = \compress_enc.u_packer.out_d).
+Adding SRST signal on $driver$compress_enc.u_packer.cnt ($dff) from module top (D = $compress_enc.u_packer.cnt$34, Q = \compress_enc.u_packer.cnt, rval = 6'000000).
+Adding EN signal on $auto$ff.cc:337:slice$565 ($sdff) from module top (D = $compress_enc.u_packer.cnt$32, Q = \compress_enc.u_packer.cnt).
+Adding SRST signal on $driver$compress_enc.u_packer.acc ($dff) from module top (D = $compress_enc.u_packer.acc$33, Q = \compress_enc.u_packer.acc, rval = 41'00000000000000000000000000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$567 ($sdff) from module top (D = $compress_enc.u_packer.acc$31, Q = \compress_enc.u_packer.acc).
+Adding SRST signal on $driver$compress_enc.o_err_range ($dff) from module top (D = $compress_enc.o_err_range$56, Q = \compress_enc.o_err_range, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$569 ($sdff) from module top (D = 1'1, Q = \compress_enc.o_err_range).
+Adding SRST signal on $driver$compress_enc.o_err_proto ($dff) from module top (D = $compress_enc.o_err_proto$57, Q = \compress_enc.o_err_proto, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$573 ($sdff) from module top (D = $compress_enc.o_err_proto$53, Q = \compress_enc.o_err_proto).
+Adding SRST signal on $driver$compress_enc.first ($dff) from module top (D = $compress_enc.first$58, Q = \compress_enc.first, rval = 1'1).
+Adding EN signal on $auto$ff.cc:337:slice$581 ($sdff) from module top (D = \enc_s_coef_last, Q = \compress_enc.first).
+Adding SRST signal on $driver$compress_enc.d_lat ($dff) from module top (D = $compress_enc.d_lat$59, Q = \compress_enc.d_lat, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$583 ($sdff) from module top (D = \compress_enc.u_compress.i_d_sel, Q = \compress_enc.d_lat).
+Adding SRST signal on $driver$compress_enc.coef_cnt ($dff) from module top (D = $compress_enc.coef_cnt$60, Q = \compress_enc.coef_cnt, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$585 ($sdff) from module top (D = $55y, Q = \compress_enc.coef_cnt).
+Adding SRST signal on $driver$ciphertext_dec.word_count ($dff) from module top (D = $ciphertext_dec.word_count$151, Q = \ciphertext_dec.word_count, rval = 7'0000000).
+Adding EN signal on $auto$ff.cc:337:slice$587 ($sdff) from module top (D = $ciphertext_dec.word_count$150, Q = \ciphertext_dec.word_count).
+Adding SRST signal on $driver$ciphertext_dec.shift_reg ($dff) from module top (D = $ciphertext_dec.shift_reg$129, Q = \ciphertext_dec.shift_reg, rval = 64'0000000000000000000000000000000000000000000000000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$589 ($sdff) from module top (D = $ciphertext_dec.shift_reg$129, Q = \ciphertext_dec.shift_reg).
+Adding SRST signal on $driver$ciphertext_dec.shift_count ($dff) from module top (D = $ciphertext_dec.shift_count$130, Q = \ciphertext_dec.shift_count, rval = 9'000000000).
+Adding EN signal on $auto$ff.cc:337:slice$593 ($sdff) from module top (D = $ciphertext_dec.shift_count$130, Q = \ciphertext_dec.shift_count).
+Adding SRST signal on $driver$ciphertext_dec.out_active ($dff) from module top (D = $ciphertext_dec.out_active$95, Q = \ciphertext_dec.out_active, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$597 ($sdff) from module top (D = $ciphertext_dec.out_active$95, Q = \ciphertext_dec.out_active).
+Adding SRST signal on $driver$ciphertext_dec.first ($dff) from module top (D = $ciphertext_dec.first$77, Q = \ciphertext_dec.first, rval = 1'1).
+Adding EN signal on $auto$ff.cc:337:slice$607 ($sdff) from module top (D = 1'0, Q = \ciphertext_dec.first).
+Adding SRST signal on $driver$ciphertext_dec.err_proto ($dff) from module top (D = $ciphertext_dec.err_proto$173, Q = \ciphertext_dec.err_proto, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$613 ($sdff) from module top (D = 1'1, Q = \ciphertext_dec.err_proto).
+Adding SRST signal on $driver$ciphertext_dec.d_reg_temp ($dff) from module top (D = $ciphertext_dec.d_reg_temp$80, Q = \ciphertext_dec.d_reg_temp, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$615 ($sdff) from module top (D = \ciphertext_dec.d, Q = \ciphertext_dec.d_reg_temp).
+Adding SRST signal on $driver$ciphertext_dec.d_pending ($dff) from module top (D = $ciphertext_dec.d_pending$93, Q = \ciphertext_dec.d_pending, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$617 ($sdff) from module top (D = 1'1, Q = \ciphertext_dec.d_pending).
+Adding SRST signal on $driver$ciphertext_dec.d_out ($dff) from module top (D = $ciphertext_dec.d_out$97, Q = \ciphertext_dec.d_out, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$625 ($sdff) from module top (D = $ciphertext_dec.d_out$97, Q = \ciphertext_dec.d_out).
+Adding SRST signal on $driver$ciphertext_dec.coef_count ($dff) from module top (D = $ciphertext_dec.coef_count$158, Q = \ciphertext_dec.coef_count, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$635 ($sdff) from module top (D = $ciphertext_dec.coef_count$157, Q = \ciphertext_dec.coef_count).
+
+45. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 41 unused cells and 41 unused wires.
+<suppressed ~42 debug messages>
+
+46. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~7 debug messages>
+
+47. Rerunning OPT passes. (Maybe there is more to do…)
+
+48. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~71 debug messages>
+
+49. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+50. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 142 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 138 cells of `\top'.
+Finding duplicate cells in `\top'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+51. Executing OPT_DFF pass (perform DFF optimizations).
+
+52. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+53. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+54. Rerunning OPT passes. (Maybe there is more to do…)
+
+55. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~71 debug messages>
+
+56. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+57. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 138 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+58. Executing OPT_DFF pass (perform DFF optimizations).
+
+59. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+60. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+61. Executing WREDUCE pass (reducing word size of cells).
+Removed top 10 bits (of 22) from port A of cell top.$2 ($shl).
+Removed top 11 bits (of 22) from port B of cell top.$3 ($add).
+Removed top 22 bits (of 44) from port A of cell top.$4 ($mul).
+Removed top 22 bits (of 44) from port B of cell top.$4 ($mul).
+Removed top 1 bits (of 44) from port Y of cell top.$4 ($mul).
+Removed top 31 bits (of 41) from port A of cell top.$14 ($and).
+Removed top 31 bits (of 41) from port B of cell top.$14 ($and).
+Removed top 31 bits (of 41) from port Y of cell top.$14 ($and).
+Removed top 31 bits (of 41) from port A of cell top.$15 ($shl).
+Removed top 2 bits (of 6) from port B of cell top.$17 ($add).
+Removed top 7 bits (of 8) from port B of cell top.$54 ($add).
+Removed top 12 bits (of 22) from port A of cell top.$104 ($mul).
+Removed top 10 bits (of 22) from port B of cell top.$104 ($mul).
+Removed top 21 bits (of 22) from port B of cell top.$105 ($add).
+Removed top 9 bits (of 22) from port Y of cell top.$105 ($add).
+Removed top 9 bits (of 22) from port A of cell top.$105 ($add).
+Removed top 18 bits (of 22) from port B of cell top.$107 ($add).
+Removed top 6 bits (of 22) from port Y of cell top.$107 ($add).
+Removed top 6 bits (of 22) from port A of cell top.$107 ($add).
+Removed top 12 bits (of 22) from port B of cell top.$109 ($add).
+Removed top 32 bits (of 64) from port A of cell top.$115 ($shl).
+Removed top 23 bits (of 32) from port A of cell top.$118 ($add).
+Removed top 26 bits (of 32) from port B of cell top.$118 ($add).
+Removed top 22 bits (of 32) from port Y of cell top.$118 ($add).
+Removed top 22 bits (of 32) from port A of cell top.$119 ($sub).
+Removed top 28 bits (of 32) from port B of cell top.$119 ($sub).
+Removed top 23 bits (of 32) from port Y of cell top.$119 ($sub).
+Removed top 1 bits (of 10) from port A of cell top.$119 ($sub).
+Removed top 5 bits (of 9) from port B of cell top.$124 ($sub).
+Removed top 23 bits (of 32) from port A of cell top.$136 ($le).
+Removed top 26 bits (of 32) from port B of cell top.$136 ($le).
+Removed top 5 bits (of 9) from port B of cell top.$138 ($ge).
+Removed top 25 bits (of 32) from port A of cell top.$147 ($sub).
+Removed top 31 bits (of 32) from port B of cell top.$147 ($sub).
+Removed top 24 bits (of 32) from port Y of cell top.$147 ($sub).
+Removed top 25 bits (of 32) from port A of cell top.$148 ($eq).
+Removed top 25 bits (of 32) from port A of cell top.$149 ($add).
+Removed top 31 bits (of 32) from port B of cell top.$149 ($add).
+Removed top 25 bits (of 32) from port Y of cell top.$149 ($add).
+Removed top 24 bits (of 32) from port A of cell top.$156 ($add).
+Removed top 31 bits (of 32) from port B of cell top.$156 ($add).
+Removed top 24 bits (of 32) from port Y of cell top.$156 ($add).
+Removed top 1 bits (of 4) from port B of cell top.$procmux$56_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell top.$procmux$140_CMP0 ($eq).
+Removed top 3 bits (of 4) from port B of cell top.$procmux$141_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell top.$procmux$325_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell top.$procmux$540_CMP0 ($eq).
+Removed top 1 bits (of 10) from port Y of cell top.$118 ($add).
+Removed top 9 bits (of 22) from wire top.$105y.
+Removed top 6 bits (of 22) from wire top.$107y.
+Removed top 23 bits (of 32) from wire top.$118y.
+Removed top 23 bits (of 32) from wire top.$119y.
+Removed top 25 bits (of 32) from wire top.$149y.
+Removed top 24 bits (of 32) from wire top.$156y.
+
+62. Executing PEEPOPT pass (run peephole optimizers).
+
+63. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+64. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module top:
+  creating $macc model for $104 ($mul).
+  creating $macc model for $105 ($add).
+  creating $macc model for $107 ($add).
+  creating $macc model for $109 ($add).
+  creating $macc model for $118 ($add).
+  creating $macc model for $119 ($sub).
+  creating $macc model for $124 ($sub).
+  creating $macc model for $147 ($sub).
+  creating $macc model for $149 ($add).
+  creating $macc model for $156 ($add).
+  creating $macc model for $17 ($add).
+  creating $macc model for $28 ($sub).
+  creating $macc model for $3 ($add).
+  creating $macc model for $4 ($mul).
+  creating $macc model for $54 ($add).
+  creating $alu model for $macc $54.
+  creating $alu model for $macc $3.
+  creating $alu model for $macc $28.
+  creating $alu model for $macc $17.
+  creating $alu model for $macc $156.
+  creating $alu model for $macc $149.
+  creating $alu model for $macc $147.
+  creating $alu model for $macc $124.
+  creating $alu model for $macc $119.
+  creating $alu model for $macc $118.
+  creating $alu model for $macc $109.
+  creating $alu model for $macc $107.
+  creating $alu model for $macc $105.
+  creating $macc cell for $4: $auto$alumacc.cc:382:replace_macc$643
+  creating $macc cell for $104: $auto$alumacc.cc:382:replace_macc$644
+  creating $alu model for $136 ($le): new $alu
+  creating $alu model for $138 ($ge): merged with $124.
+  creating $alu model for $18 ($ge): merged with $28.
+  creating $alu model for $49 ($ge): new $alu
+  creating $alu cell for $49: $auto$alumacc.cc:512:replace_alu$647
+  creating $alu cell for $136: $auto$alumacc.cc:512:replace_alu$660
+  creating $alu cell for $105: $auto$alumacc.cc:512:replace_alu$669
+  creating $alu cell for $107: $auto$alumacc.cc:512:replace_alu$672
+  creating $alu cell for $109: $auto$alumacc.cc:512:replace_alu$675
+  creating $alu cell for $118: $auto$alumacc.cc:512:replace_alu$678
+  creating $alu cell for $119: $auto$alumacc.cc:512:replace_alu$681
+  creating $alu cell for $124, $138: $auto$alumacc.cc:512:replace_alu$684
+  creating $alu cell for $147: $auto$alumacc.cc:512:replace_alu$697
+  creating $alu cell for $149: $auto$alumacc.cc:512:replace_alu$700
+  creating $alu cell for $156: $auto$alumacc.cc:512:replace_alu$703
+  creating $alu cell for $17: $auto$alumacc.cc:512:replace_alu$706
+  creating $alu cell for $28, $18: $auto$alumacc.cc:512:replace_alu$709
+  creating $alu cell for $3: $auto$alumacc.cc:512:replace_alu$722
+  creating $alu cell for $54: $auto$alumacc.cc:512:replace_alu$725
+  created 15 $alu and 2 $macc cells.
+
+65. Executing SHARE pass (SAT-based resource sharing).
+Found 4 cells in module top that may be considered for resource sharing.
+  Analyzing resource sharing options for $2 ($shl):
+    Found 3 activation_patterns using ctrl signal { $procmux$548_CMP $procmux$541_CMP $procmux$540_CMP }.
+    No candidates found.
+  Analyzing resource sharing options for $123 ($shr):
+    Found 1 activation_patterns using ctrl signal { $114y \ciphertext_dec.shift_out \ciphertext_dec.shift_in }.
+    Found 1 candidates: $117
+    Analyzing resource sharing with $117 ($shr):
+      Found 1 activation_patterns using ctrl signal $114y.
+      Activation pattern for cell $123: { $114y \ciphertext_dec.shift_out \ciphertext_dec.shift_in } = 3'010
+      Activation pattern for cell $117: $114y = 1'1
+      According to the SAT solver this pair of cells can be shared. (Pattern only case)
+      Simplified activation pattern for cell $123: $114y = 1'0
+      Simplified activation pattern for cell $117: $114y = 1'1
+      Activation signal for $123: $auto$share.cc:1068:make_cell_activation_logic$728
+      New cell: $auto$share.cc:669:make_supercell$735 ($shr)
+  Analyzing resource sharing options for $auto$share.cc:669:make_supercell$735 ($shr):
+    Found 2 activation_patterns using ctrl signal { $114y \ciphertext_dec.shift_out \ciphertext_dec.shift_in }.
+    No candidates found.
+  Analyzing resource sharing options for $115 ($shl):
+    Found 2 activation_patterns using ctrl signal { $114y \ciphertext_dec.shift_in }.
+    No candidates found.
+Removing 2 cells in module top:
+  Removing cell $117 ($shr).
+  Removing cell $123 ($shr).
+
+66. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~3 debug messages>
+
+67. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 157 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 156 cells of `\top'.
+Finding duplicate cells in `\top'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+68. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~73 debug messages>
+
+69. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+70. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 156 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+71. Executing OPT_DFF pass (perform DFF optimizations).
+
+72. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 1 unused cells and 8 unused wires.
+<suppressed ~3 debug messages>
+
+73. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+74. Rerunning OPT passes. (Maybe there is more to do…)
+
+75. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~73 debug messages>
+
+76. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+77. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 154 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+78. Executing OPT_DFF pass (perform DFF optimizations).
+
+79. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+80. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+81. Executing MEMORY pass.
+
+81.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+81.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+81.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+81.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+81.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+81.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+81.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+81.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+81.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+81.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+82. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+83. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~25 debug messages>
+
+84. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 149 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+85. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $auto$ff.cc:337:slice$594 ($sdffe) from module top (D = $ciphertext_dec.shift_count$130 [4:0], Q = \ciphertext_dec.shift_count [4:0]).
+
+86. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 25 unused wires.
+<suppressed ~1 debug messages>
+
+87. Rerunning OPT passes (Removed registers in this run.)
+
+88. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~1 debug messages>
+
+89. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 152 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+90. Executing OPT_DFF pass (perform DFF optimizations).
+
+91. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+92. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+93. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+94. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 152 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+95. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~47 debug messages>
+
+96. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+    Consolidated identical input bits for $pmux cell $procmux$323:
+      Old ports: A=4'0001, B=8'01001010, Y=\ciphertext_dec.d
+      New ports: A=3'001, B=6'100010, Y=\ciphertext_dec.d [2:0]
+      New connections: \ciphertext_dec.d [3] = \ciphertext_dec.d [1]
+    Consolidated identical input bits for $mux cell $procmux$418:
+      Old ports: A=\compress_enc.u_packer.cnt_next, B={ $28y [5] \compress_enc.u_packer.cnt_next [4:0] }, Y=$compress_enc.u_packer.cnt$30
+      New ports: A=\compress_enc.u_packer.cnt_next [5], B=$28y [5], Y=$compress_enc.u_packer.cnt$30 [5]
+      New connections: $compress_enc.u_packer.cnt$30 [4:0] = \compress_enc.u_packer.cnt_next [4:0]
+    Consolidated identical input bits for $pmux cell $procmux$539:
+      Old ports: A=10'1111111111, B=20'00000000010000001111, Y=\compress_enc.u_packer.c_mask
+      New ports: A=2'11, B=4'0001, Y={ \compress_enc.u_packer.c_mask [4] \compress_enc.u_packer.c_mask [1] }
+      New connections: { \compress_enc.u_packer.c_mask [9:5] \compress_enc.u_packer.c_mask [3:2] \compress_enc.u_packer.c_mask [0] } = { \compress_enc.u_packer.c_mask [4] \compress_enc.u_packer.c_mask [4] \compress_enc.u_packer.c_mask [4] \compress_enc.u_packer.c_mask [4] \compress_enc.u_packer.c_mask [4] \compress_enc.u_packer.c_mask [1] \compress_enc.u_packer.c_mask [1] 1'1 }
+    Consolidated identical input bits for $pmux cell $procmux$54:
+      Old ports: A=7'0001000, B=14'01000001010000, Y=\ciphertext_dec.word_max
+      New ports: A=3'001, B=6'100010, Y=\ciphertext_dec.word_max [5:3]
+      New connections: { \ciphertext_dec.word_max [6] \ciphertext_dec.word_max [2:0] } = { \ciphertext_dec.word_max [4] 3'000 }
+    Consolidated identical input bits for $pmux cell $procmux$543:
+      Old ports: A=4'1010, B=8'00010100, Y=\compress_enc.u_packer.d_bits
+      New ports: A=3'010, B=6'001100, Y=\compress_enc.u_packer.d_bits [2:0]
+      New connections: \compress_enc.u_packer.d_bits [3] = \compress_enc.u_packer.d_bits [1]
+    Consolidated identical input bits for $pmux cell $procmux$552:
+      Old ports: A=4'0000, B=12'000101001010, Y=\compress_enc.u_compress.sh
+      New ports: A=3'000, B=9'001100010, Y=\compress_enc.u_compress.sh [2:0]
+      New connections: \compress_enc.u_compress.sh [3] = \compress_enc.u_compress.sh [1]
+  Optimizing cells in module \top.
+Performed a total of 6 changes.
+
+97. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 152 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+98. Executing OPT_SHARE pass.
+    Found cells that share an operand and can be merged by moving the $pmux $procmux$138 in front of them:
+        $auto$alumacc.cc:512:replace_alu$675
+        $auto$alumacc.cc:512:replace_alu$672
+        $auto$alumacc.cc:512:replace_alu$669
+
+99. Executing OPT_DFF pass (perform DFF optimizations).
+
+100. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 9 unused wires.
+<suppressed ~1 debug messages>
+
+101. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~12 debug messages>
+
+102. Rerunning OPT passes. (Maybe there is more to do…)
+
+103. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~49 debug messages>
+
+104. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+    New ctrl vector for $pmux cell $procmux$138: $auto$opt_reduce.cc:137:opt_pmux$784
+  Optimizing cells in module \top.
+Performed a total of 1 changes.
+
+105. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 153 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+106. Executing OPT_SHARE pass.
+
+107. Executing OPT_DFF pass (perform DFF optimizations).
+
+108. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+109. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+110. Rerunning OPT passes. (Maybe there is more to do…)
+
+111. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~49 debug messages>
+
+112. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+113. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 153 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+114. Executing OPT_SHARE pass.
+
+115. Executing OPT_DFF pass (perform DFF optimizations).
+
+116. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+117. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+118. Executing TECHMAP pass (map to technology primitives).
+
+118.1. Executing Verilog-2005 frontend: /nix/store/f1q0w7rd0a4ny4hqvfxlhs4cmariidcy-yosys-0.62/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/nix/store/f1q0w7rd0a4ny4hqvfxlhs4cmariidcy-yosys-0.62/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+118.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod$32e7c4d6f92ff4337599ece53082d2e88a82a9f2\_90_pmux for cells of type $pmux.
+Using template $paramod$b18e16801adf491a64caa0542270798e5d4ac6b6\_90_alu for cells of type $alu.
+Using template $paramod$fc972a7a46956c1788f3cb5257b53c8f1df2d0cc\_90_alu for cells of type $alu.
+Using template $paramod$0c16c00f0f574905a99617e9ad4871dd8ff9dbb0\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$constmap:4390dd637e091d3ac3a28f04c5fc1a90a4738f00$paramod$c0a6b4e9c0a1cef20be30710c0b53b14a087f884\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using template $paramod$c3cd1564c35d873179656addd6052d7ea8b6d991\_90_alu for cells of type $alu.
+Using template $paramod$85df5dc01c7df96a7d8e5f1fdf76ce9ac452af63\_90_pmux for cells of type $pmux.
+Using template $paramod$constmap:14b7c5f35ba3f16d2c40dca34fae9d65e43d53db$paramod$b9286d626e1dff899d7518104211ca464ed5f5e5\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$03aab603bd5a8cc03f7fb3bb0e7f13d16102107f\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$5bb6c3f3e4a5303115f41a182fad517280ea0b25\_90_alu for cells of type $alu.
+Using template $paramod$103b4016182df467cceab67bcf3e18e6361ec0fd\_90_alu for cells of type $alu.
+Using template $paramod$8f00ca5ffae7aacb4fd127c662dabcdb3ad72531\_90_alu for cells of type $alu.
+Using template $paramod$32a7b7b86c07519b7537abc18e96f0331f97914d\_90_alu for cells of type $alu.
+Using template $paramod$215440792383f7884e57d9c95f84e9552d0bf4ac\_90_alu for cells of type $alu.
+Using template $paramod$8742280fdebca84e1c87f2a86ed84f62d558f4cc\_90_alu for cells of type $alu.
+Using template $paramod$ee3d784672cdb1cb32d9a801a3af776716f16b74\_90_alu for cells of type $alu.
+Using extmapper maccmap for cells of type $macc_v2.
+  add 12'110100000001 * \ciphertext_dec.u_decompress.data_in (12x10 bits, unsigned)
+  add \compress_enc.u_compress.n * 22'1001110101111101101111 (22x22 bits, unsigned)
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_not.
+Using template $paramod$effaf36432c334223db2ff0ecd7fefb10188d957\_90_pmux for cells of type $pmux.
+Using template $paramod$constmap:38c1de9e7340919ecea1dd2a634ddb9018a73cf1$paramod$1f8ea3e752465667234d8df8afe158e74300a216\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $eq.
+Using template $paramod$constmap:5caa0978c825606e491bc18a9169ce9f805cc068$paramod$3a86c1451a3024269434406ff6cb639245181ad5\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using template $paramod$521ce43182eecb9f60c72393a788160d2c356bf5\_90_pmux for cells of type $pmux.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000101011 for cells of type $fa.
+Using template $paramod$52434018ec8a02e79051cb559e8516c70bddda5e\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010110 for cells of type $fa.
+Using template $paramod$e161c1674351796cd6dd381e70ff05458bfe7755\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000101 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000101 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001111 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001111 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000111 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000111 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001101 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001101 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001100 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000101011 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010110 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~5280 debug messages>
+
+119. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~5872 debug messages>
+
+120. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 4513 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 4270 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 4168 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 4118 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 4074 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 4070 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 4066 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 4064 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 4061 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 4060 cells of `\top'.
+Finding duplicate cells in `\top'.
+<suppressed ~1359 debug messages>
+Removed a total of 453 cells.
+
+121. Executing OPT_DFF pass (perform DFF optimizations).
+
+122. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 229 unused cells and 1602 unused wires.
+<suppressed ~230 debug messages>
+
+123. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+124. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 3831 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+125. Executing OPT_DFF pass (perform DFF optimizations).
+
+126. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+127. Executing ABC pass (technology mapping using ABC).
+
+127.1. Extracting gate netlist of module `\top' to `<abc-temp-dir>/input.blif'..
+Replacing 5 occurrences of constant undef bits with constant zero bits
+
+127.1.1. Executed ABC.
+Extracted 3639 gates and 3853 wires to a netlist network with 211 inputs and 216 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library /tmp/yosys-abc-VvwonH/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+127.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       39
+ABC RESULTS:            ANDNOT cells:     1016
+ABC RESULTS:               MUX cells:      772
+ABC RESULTS:              NAND cells:       99
+ABC RESULTS:               NOR cells:      169
+ABC RESULTS:               NOT cells:      189
+ABC RESULTS:                OR cells:      431
+ABC RESULTS:             ORNOT cells:      194
+ABC RESULTS:              XNOR cells:      233
+ABC RESULTS:               XOR cells:      539
+ABC RESULTS:        internal signals:     3426
+ABC RESULTS:           input signals:      211
+ABC RESULTS:          output signals:      216
+Removing temp directory.
+Removing global temp directory.
+
+128. Executing OPT pass (performing simple optimizations).
+
+128.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~256 debug messages>
+
+128.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 3873 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 3862 cells of `\top'.
+Finding duplicate cells in `\top'.
+<suppressed ~33 debug messages>
+Removed a total of 11 cells.
+
+128.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+128.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 1 unused cells and 830 unused wires.
+<suppressed ~14 debug messages>
+
+128.5. Finished fast OPT passes.
+
+129. Executing HIERARCHY pass (managing design hierarchy).
+
+129.1. Analyzing design hierarchy..
+Top module:  \top
+
+129.2. Analyzing design hierarchy..
+Top module:  \top
+Removed 0 unused modules.
+
+130. Executing CHECK pass (checking for obvious problems).
+Checking module top...
+Found and reported 0 problems.
+
+131. Printing statistics.
+
+=== top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     3701 wires
+     4264 wire bits
+       95 public wires
+      651 public wire bits
+       23 ports
+      109 port bits
+     3861 cells
+     1014   $_ANDNOT_
+       38   $_AND_
+      772   $_MUX_
+       99   $_NAND_
+      163   $_NOR_
+      188   $_NOT_
+      192   $_ORNOT_
+      431   $_OR_
+      188   $_SDFFE_PN0P_
+        1   $_SDFFE_PN1P_
+        1   $_SDFFE_PP0P_
+        1   $_SDFFE_PP1P_
+        1   $_SDFF_PN0_
+      233   $_XNOR_
+      539   $_XOR_
+
+132. Executing OPT pass (performing simple optimizations).
+
+132.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+132.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 3861 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+132.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+132.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+132.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 3861 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+132.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+132.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+132.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+132.9. Finished fast OPT passes. (There is nothing left to do.)
+
+133. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 52 unused wires.
+<suppressed ~52 debug messages>
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_17-48-46/tmp/beb33e09997e489a929128dfc30e5273.lib ",
+   "modules": {
+      "\\top": {
+         "num_wires":         3649,
+         "num_wire_bits":     3929,
+         "num_pub_wires":     43,
+         "num_pub_wire_bits": 316,
+         "num_ports":         23,
+         "num_port_bits":     109,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         3861,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 1014,
+            "$_AND_": 38,
+            "$_MUX_": 772,
+            "$_NAND_": 99,
+            "$_NOR_": 163,
+            "$_NOT_": 188,
+            "$_ORNOT_": 192,
+            "$_OR_": 431,
+            "$_SDFFE_PN0P_": 188,
+            "$_SDFFE_PN1P_": 1,
+            "$_SDFFE_PP0P_": 1,
+            "$_SDFFE_PP1P_": 1,
+            "$_SDFF_PN0_": 1,
+            "$_XNOR_": 233,
+            "$_XOR_": 539
+         }
+      }
+   },
+      "design": {
+         "num_wires":         3649,
+         "num_wire_bits":     3929,
+         "num_pub_wires":     43,
+         "num_pub_wire_bits": 316,
+         "num_ports":         23,
+         "num_port_bits":     109,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         3861,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 1014,
+            "$_AND_": 38,
+            "$_MUX_": 772,
+            "$_NAND_": 99,
+            "$_NOR_": 163,
+            "$_NOT_": 188,
+            "$_ORNOT_": 192,
+            "$_OR_": 431,
+            "$_SDFFE_PN0P_": 188,
+            "$_SDFFE_PN1P_": 1,
+            "$_SDFFE_PP0P_": 1,
+            "$_SDFFE_PP1P_": 1,
+            "$_SDFF_PN0_": 1,
+            "$_XNOR_": 233,
+            "$_XOR_": 539
+         }
+      }
+}
+
+134. Printing statistics.
+
+=== top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     3649 wires
+     3929 wire bits
+       43 public wires
+      316 public wire bits
+       23 ports
+      109 port bits
+     3861 cells
+     1014   $_ANDNOT_
+       38   $_AND_
+      772   $_MUX_
+       99   $_NAND_
+      163   $_NOR_
+      188   $_NOT_
+      192   $_ORNOT_
+      431   $_OR_
+      188   $_SDFFE_PN0P_
+        1   $_SDFFE_PN1P_
+        1   $_SDFFE_PP0P_
+        1   $_SDFFE_PP1P_
+        1   $_SDFF_PN0_
+      233   $_XNOR_
+      539   $_XOR_
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_SDFFE_PN0P_ is unknown!
+   Area for cell type $_SDFFE_PN1P_ is unknown!
+   Area for cell type $_SDFFE_PP0P_ is unknown!
+   Area for cell type $_SDFFE_PP1P_ is unknown!
+   Area for cell type $_SDFF_PN0_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+[INFO] Applying tri-state buffer mapping from '/home/minh-bui/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v'…
+
+135. Executing TECHMAP pass (map to technology primitives).
+
+135.1. Executing Verilog-2005 frontend: /home/minh-bui/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v
+Parsing Verilog input from `/home/minh-bui/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v' to AST representation.
+Generating RTLIL representation for module `$_TBUF_'.
+Successfully finished Verilog frontend.
+
+135.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~3 debug messages>
+
+136. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+[INFO] Applying latch mapping from '/home/minh-bui/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v'…
+
+137. Executing TECHMAP pass (map to technology primitives).
+
+137.1. Executing Verilog-2005 frontend: /home/minh-bui/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v
+Parsing Verilog input from `/home/minh-bui/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v' to AST representation.
+Generating RTLIL representation for module `$_DLATCH_P_'.
+Generating RTLIL representation for module `$_DLATCH_N_'.
+Successfully finished Verilog frontend.
+
+137.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+138. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+139. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_2 (noninv, pins=3, area=21.27) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__dfbbn_2 (noninv, pins=6, area=35.03) is a direct match for cell type $_DFFSR_NNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_2 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_2 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    \sky130_fd_sc_hd__dfbbn_2 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    unmapped dff cell: $_DFFSR_PNN_
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+139.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+Mapping DFF cells in module `\top':
+  mapped 192 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_2 cells.
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_17-48-46/tmp/beb33e09997e489a929128dfc30e5273.lib ",
+   "modules": {
+      "\\top": {
+         "num_wires":         4032,
+         "num_wire_bits":     4312,
+         "num_pub_wires":     43,
+         "num_pub_wire_bits": 316,
+         "num_ports":         23,
+         "num_port_bits":     109,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         4244,
+         "num_submodules":       0,
+         "area":              4083.916800,
+         "sequential_area":    4083.916800,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 1014,
+            "$_AND_": 38,
+            "$_MUX_": 1155,
+            "$_NAND_": 99,
+            "$_NOR_": 163,
+            "$_NOT_": 188,
+            "$_ORNOT_": 192,
+            "$_OR_": 431,
+            "$_XNOR_": 233,
+            "$_XOR_": 539,
+            "sky130_fd_sc_hd__dfxtp_2": 192
+         }
+      }
+   },
+      "design": {
+         "num_wires":         4032,
+         "num_wire_bits":     4312,
+         "num_pub_wires":     43,
+         "num_pub_wire_bits": 316,
+         "num_ports":         23,
+         "num_port_bits":     109,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         4244,
+         "num_submodules":       0,
+         "area":              4083.916800,
+         "sequential_area":    4083.916800,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 1014,
+            "$_AND_": 38,
+            "$_MUX_": 1155,
+            "$_NAND_": 99,
+            "$_NOR_": 163,
+            "$_NOT_": 188,
+            "$_ORNOT_": 192,
+            "$_OR_": 431,
+            "$_XNOR_": 233,
+            "$_XOR_": 539,
+            "sky130_fd_sc_hd__dfxtp_2": 192
+         }
+      }
+}
+
+140. Printing statistics.
+
+=== top ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     4032        - wires
+     4312        - wire bits
+       43        - public wires
+      316        - public wire bits
+       23        - ports
+      109        - port bits
+     4244 4.08E+03 cells
+     1014        -   $_ANDNOT_
+       38        -   $_AND_
+     1155        -   $_MUX_
+       99        -   $_NAND_
+      163        -   $_NOR_
+      188        -   $_NOT_
+      192        -   $_ORNOT_
+      431        -   $_OR_
+      233        -   $_XNOR_
+      539        -   $_XOR_
+      192 4.08E+03   sky130_fd_sc_hd__dfxtp_2
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+   Chip area for module '\top': 4083.916800
+     of which used for sequential elements: 4083.916800 (100.00%)
+
+[INFO] Using generated ABC script '/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_17-48-46/06-yosys-synthesis/AREA_0.abc'…
+
+141. Executing ABC pass (technology mapping using ABC).
+
+141.1. Extracting gate netlist of module `\top' to `/tmp/yosys-abc-PjFSqm/input.blif'..
+
+141.1.1. Executed ABC.
+Extracted 4052 gates and 4301 wires to a netlist network with 247 inputs and 208 outputs.
+Running ABC script: /tmp/yosys-abc-PjFSqm/abc.script
+ABC: ======== ABC command line "source /tmp/yosys-abc-PjFSqm/abc.script"
+ABC: + read_blif /tmp/yosys-abc-PjFSqm/input.blif 
+ABC: + read_lib -w /home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_17-48-46/tmp/beb33e09997e489a929128dfc30e5273.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.03 sec
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_17-48-46/tmp/beb33e09997e489a929128dfc30e5273.lib" has 175 cells (17 skipped: 14 seq; 3 tri-state; 0 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.05 sec
+ABC: Memory =    9.54 MB. Time =     0.05 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + read_constr -v /home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_17-48-46/06-yosys-synthesis/synthesis.abc.sdc 
+ABC: Setting driving cell to be "sky130_fd_sc_hd__inv_2".
+ABC: Setting output load to be 33.442001.
+ABC: + source /home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_17-48-46/06-yosys-synthesis/AREA_0.abc 
+ABC: Error: The network is combinational.
+ABC: WireLoad = "none"  Gates =   3127 (  2.9 %)   Cap = 10.5 ff (  3.4 %)   Area =    29254.31 ( 86.9 %)   Delay = 11093.74 ps  (  5.9 %)               
+ABC: Path  0 --      93 : 0    6 pi                        A =   0.00  Df =  59.0  -32.1 ps  S =  88.2 ps  Cin =  0.0 ff  Cout =  17.9 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --    1619 : 3   31 sky130_fd_sc_hd__mux2_1   A =  11.26  Df = 752.3 -118.2 ps  S = 723.1 ps  Cin =  2.3 ff  Cout =  82.5 ff  Cmax = 173.0 ff  G = 3473  
+ABC: Path  2 --    1659 : 6    3 sky130_fd_sc_hd__mux4_2   A =  22.52  Df =1356.3 -113.5 ps  S = 106.1 ps  Cin =  2.6 ff  Cout =  10.8 ff  Cmax = 301.2 ff  G =  393  
+ABC: Path  3 --    1667 : 2    5 sky130_fd_sc_hd__and2_2   A =   7.51  Df =1542.0  -59.6 ps  S =  86.2 ps  Cin =  1.5 ff  Cout =  12.7 ff  Cmax = 303.0 ff  G =  828  
+ABC: Path  4 --    1670 : 3    3 sky130_fd_sc_hd__a21o_2   A =   8.76  Df =1772.6  -83.7 ps  S =  57.6 ps  Cin =  2.4 ff  Cout =   8.7 ff  Cmax = 309.5 ff  G =  349  
+ABC: Path  5 --    1682 : 3    5 sky130_fd_sc_hd__a21oi_2  A =   8.76  Df =2007.7 -261.4 ps  S = 247.8 ps  Cin =  4.6 ff  Cout =  18.5 ff  Cmax = 128.2 ff  G =  386  
+ABC: Path  6 --    1698 : 4    5 sky130_fd_sc_hd__or4b_2   A =  10.01  Df =2450.1 -243.7 ps  S = 123.1 ps  Cin =  1.5 ff  Cout =   8.6 ff  Cmax = 265.5 ff  G =  556  
+ABC: Path  7 --    1795 : 2   13 sky130_fd_sc_hd__and2_2   A =   7.51  Df =2743.6 -238.5 ps  S = 256.6 ps  Cin =  1.5 ff  Cout =  49.1 ff  Cmax = 303.0 ff  G = 3209  
+ABC: Path  8 --    1798 : 3    3 sky130_fd_sc_hd__and3_2   A =   7.51  Df =2984.2 -231.9 ps  S =  70.5 ps  Cin =  1.5 ff  Cout =   8.3 ff  Cmax = 309.5 ff  G =  535  
+ABC: Path  9 --    2445 : 3    6 sky130_fd_sc_hd__or3_2    A =   7.51  Df =3516.0 -409.2 ps  S = 135.9 ps  Cin =  1.5 ff  Cout =  23.2 ff  Cmax = 310.4 ff  G = 1483  
+ABC: Path 10 --    2742 : 3    2 sky130_fd_sc_hd__a21o_2   A =   8.76  Df =3745.3 -382.1 ps  S =  49.3 ps  Cin =  2.4 ff  Cout =   6.6 ff  Cmax = 309.5 ff  G =  270  
+ABC: Path 11 --    2743 : 3    3 sky130_fd_sc_hd__and3_2   A =   7.51  Df =3963.6 -123.6 ps  S =  68.3 ps  Cin =  1.5 ff  Cout =   8.2 ff  Cmax = 309.5 ff  G =  525  
+ABC: Path 12 --    2745 : 3    2 sky130_fd_sc_hd__or3_2    A =   7.51  Df =4424.5 -343.9 ps  S =  88.7 ps  Cin =  1.5 ff  Cout =   6.1 ff  Cmax = 310.4 ff  G =  391  
+ABC: Path 13 --    2747 : 3    4 sky130_fd_sc_hd__and3_2   A =   7.51  Df =4665.9 -313.5 ps  S =  96.0 ps  Cin =  1.5 ff  Cout =  14.3 ff  Cmax = 309.5 ff  G =  902  
+ABC: Path 14 --    2791 : 4    2 sky130_fd_sc_hd__o211a_2  A =  10.01  Df =4935.9 -158.6 ps  S =  61.8 ps  Cin =  2.4 ff  Cout =   6.4 ff  Cmax = 268.3 ff  G =  255  
+ABC: Path 15 --    2802 : 4    3 sky130_fd_sc_hd__or4_2    A =   8.76  Df =5621.3 -516.9 ps  S = 131.4 ps  Cin =  1.5 ff  Cout =  10.6 ff  Cmax = 310.4 ff  G =  681  
+ABC: Path 16 --    2804 : 4    2 sky130_fd_sc_hd__a211oi_2 A =  12.51  Df =5895.2 -603.5 ps  S = 198.6 ps  Cin =  4.4 ff  Cout =   6.3 ff  Cmax =  88.8 ff  G =  136  
+ABC: Path 17 --    2807 : 2    1 sky130_fd_sc_hd__and2b_2  A =   8.76  Df =6153.5 -234.6 ps  S =  61.5 ps  Cin =  1.6 ff  Cout =   8.4 ff  Cmax = 310.4 ff  G =  521  
+ABC: Path 18 --    2846 : 2    2 sky130_fd_sc_hd__xnor2_2  A =  16.27  Df =6264.5 -219.1 ps  S = 102.9 ps  Cin =  8.5 ff  Cout =   3.0 ff  Cmax = 121.8 ff  G =   34  
+ABC: Path 19 --    2847 : 3    5 sky130_fd_sc_hd__o21ba_2  A =  10.01  Df =6465.5 -101.8 ps  S = 111.5 ps  Cin =  2.1 ff  Cout =  16.9 ff  Cmax = 264.6 ff  G =  790  
+ABC: Path 20 --    2852 : 2    1 sky130_fd_sc_hd__and2_2   A =   7.51  Df =6634.0 -125.0 ps  S =  38.7 ps  Cin =  1.5 ff  Cout =   2.5 ff  Cmax = 303.0 ff  G =  161  
+ABC: Path 21 --    2861 : 4    2 sky130_fd_sc_hd__a211o_2  A =  10.01  Df =6929.0 -266.7 ps  S =  48.7 ps  Cin =  2.4 ff  Cout =   3.4 ff  Cmax = 325.0 ff  G =  138  
+ABC: Path 22 --    2866 : 4    2 sky130_fd_sc_hd__or4_2    A =   8.76  Df =7571.2 -397.9 ps  S = 104.1 ps  Cin =  1.5 ff  Cout =   4.1 ff  Cmax = 310.4 ff  G =  260  
+ABC: Path 23 --    2867 : 3    2 sky130_fd_sc_hd__or3b_2   A =   8.76  Df =8035.5 -422.3 ps  S =  84.3 ps  Cin =  1.5 ff  Cout =   4.9 ff  Cmax = 269.2 ff  G =  312  
+ABC: Path 24 --    3129 : 3    2 sky130_fd_sc_hd__a21o_2   A =   8.76  Df =8245.4 -509.7 ps  S =  49.9 ps  Cin =  2.4 ff  Cout =   7.0 ff  Cmax = 309.5 ff  G =  286  
+ABC: Path 25 --    3155 : 3    5 sky130_fd_sc_hd__a21o_2   A =   8.76  Df =8492.0 -586.1 ps  S = 102.3 ps  Cin =  2.4 ff  Cout =  18.4 ff  Cmax = 309.5 ff  G =  754  
+ABC: Path 26 --    3226 : 5    4 sky130_fd_sc_hd__a311o_2  A =  11.26  Df =8837.4 -731.9 ps  S =  75.4 ps  Cin =  2.3 ff  Cout =  10.2 ff  Cmax = 298.5 ff  G =  429  
+ABC: Path 27 --    3238 : 3    7 sky130_fd_sc_hd__a21o_2   A =   8.76  Df =9099.4 -809.2 ps  S = 111.2 ps  Cin =  2.4 ff  Cout =  20.3 ff  Cmax = 309.5 ff  G =  826  
+ABC: Path 28 --    3239 : 4    3 sky130_fd_sc_hd__a31o_2   A =   8.76  Df =9355.6 -274.7 ps  S =  52.3 ps  Cin =  2.4 ff  Cout =   5.3 ff  Cmax = 271.9 ff  G =  214  
+ABC: Path 29 --    3241 : 6    2 sky130_fd_sc_hd__mux4_2   A =  22.52  Df =9812.5 -510.0 ps  S =  81.4 ps  Cin =  2.6 ff  Cout =   3.2 ff  Cmax = 301.2 ff  G =  119  
+ABC: Path 30 --    3384 : 3    3 sky130_fd_sc_hd__mux2_1   A =  11.26  Df =10153.0 -675.0 ps  S = 116.4 ps  Cin =  2.3 ff  Cout =  11.6 ff  Cmax = 173.0 ff  G =  487  
+ABC: Path 31 --    3461 : 2    2 sky130_fd_sc_hd__and2_2   A =   7.51  Df =10362.3 -728.1 ps  S =  49.3 ps  Cin =  1.5 ff  Cout =   4.2 ff  Cmax = 303.0 ff  G =  272  
+ABC: Path 32 --    3463 : 3    1 sky130_fd_sc_hd__or3_2    A =   7.51  Df =10795.0-1061.9 ps  S =  73.3 ps  Cin =  1.5 ff  Cout =   2.5 ff  Cmax = 310.4 ff  G =  155  
+ABC: Path 33 --    3542 : 4    1 sky130_fd_sc_hd__a22o_2   A =  10.01  Df =11093.7-1135.2 ps  S = 184.2 ps  Cin =  2.3 ff  Cout =  33.4 ff  Cmax = 301.2 ff  G = 1424  
+ABC: Start-point = pi92 (\compress_enc.first).  End-point = po189 ($auto$rtlil.cc:3583:MuxGate$18623).
+ABC: netlist                       : i/o =  247/  208  lat =    0  nd =  3127  edge =   8582  area =29259.85  delay =34.00  lev = 34
+ABC: + write_blif /tmp/yosys-abc-PjFSqm/output.blif 
+
+141.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a2111o_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a211o_2 cells:       60
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_2 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__a21bo_2 cells:       27
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_2 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__a21o_2 cells:      202
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_2 cells:      136
+ABC RESULTS:   sky130_fd_sc_hd__a221o_2 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__a22o_2 cells:       46
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_2 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2o_2 cells:       30
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2oi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a311o_2 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__a31o_2 cells:       42
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_2 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__a32o_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__a32oi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a41o_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__and2_2 cells:      149
+ABC RESULTS:   sky130_fd_sc_hd__and2b_2 cells:       64
+ABC RESULTS:   sky130_fd_sc_hd__and3_2 cells:      120
+ABC RESULTS:   sky130_fd_sc_hd__and3b_2 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__and4_2 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__and4b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and4bb_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__inv_2 cells:       91
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:      257
+ABC RESULTS:   sky130_fd_sc_hd__mux4_2 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__nand2_2 cells:      272
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_2 cells:       54
+ABC RESULTS:   sky130_fd_sc_hd__nand3_2 cells:       90
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__nand4_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__nand4b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor2_2 cells:      279
+ABC RESULTS:   sky130_fd_sc_hd__nor3_2 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o2111a_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__o211a_2 cells:       90
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_2 cells:       23
+ABC RESULTS:   sky130_fd_sc_hd__o21a_2 cells:       65
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_2 cells:      152
+ABC RESULTS:   sky130_fd_sc_hd__o21ba_2 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_2 cells:       21
+ABC RESULTS:   sky130_fd_sc_hd__o221a_2 cells:       46
+ABC RESULTS:   sky130_fd_sc_hd__o221ai_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o22a_2 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__o2bb2a_2 cells:       34
+ABC RESULTS:   sky130_fd_sc_hd__o2bb2ai_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o311a_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o31a_2 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o32a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o32ai_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o41a_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:      144
+ABC RESULTS:   sky130_fd_sc_hd__or3_2 cells:       53
+ABC RESULTS:   sky130_fd_sc_hd__or3b_2 cells:       29
+ABC RESULTS:   sky130_fd_sc_hd__or4_2 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__or4b_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__or4bb_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_2 cells:      207
+ABC RESULTS:   sky130_fd_sc_hd__xor2_2 cells:      108
+ABC RESULTS:        internal signals:     3846
+ABC RESULTS:           input signals:      247
+ABC RESULTS:          output signals:      208
+Removing temp directory.
+Removing global temp directory.
+
+142. Executing SETUNDEF pass (replace undef values with defined constants).
+
+143. Executing HILOMAP pass (mapping to constant drivers).
+
+144. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+145. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 4311 unused wires.
+<suppressed ~53 debug messages>
+
+146. Executing INSBUF pass (insert buffer cells for connected wires).
+
+147. Executing CHECK pass (checking for obvious problems).
+Checking module top...
+Found and reported 0 problems.
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_17-48-46/tmp/beb33e09997e489a929128dfc30e5273.lib ",
+   "modules": {
+      "\\top": {
+         "num_wires":         3289,
+         "num_wire_bits":     3375,
+         "num_pub_wires":     178,
+         "num_pub_wire_bits": 264,
+         "num_ports":         23,
+         "num_port_bits":     109,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         3319,
+         "num_submodules":       0,
+         "area":              33338.224000,
+         "sequential_area":    4083.916800,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a2111o_2": 1,
+            "sky130_fd_sc_hd__a211o_2": 60,
+            "sky130_fd_sc_hd__a211oi_2": 16,
+            "sky130_fd_sc_hd__a21bo_2": 27,
+            "sky130_fd_sc_hd__a21boi_2": 9,
+            "sky130_fd_sc_hd__a21o_2": 202,
+            "sky130_fd_sc_hd__a21oi_2": 136,
+            "sky130_fd_sc_hd__a221o_2": 12,
+            "sky130_fd_sc_hd__a22o_2": 46,
+            "sky130_fd_sc_hd__a22oi_2": 15,
+            "sky130_fd_sc_hd__a2bb2o_2": 30,
+            "sky130_fd_sc_hd__a2bb2oi_2": 1,
+            "sky130_fd_sc_hd__a311o_2": 10,
+            "sky130_fd_sc_hd__a31o_2": 42,
+            "sky130_fd_sc_hd__a31oi_2": 10,
+            "sky130_fd_sc_hd__a32o_2": 6,
+            "sky130_fd_sc_hd__a32oi_2": 1,
+            "sky130_fd_sc_hd__a41o_2": 5,
+            "sky130_fd_sc_hd__and2_2": 149,
+            "sky130_fd_sc_hd__and2b_2": 64,
+            "sky130_fd_sc_hd__and3_2": 120,
+            "sky130_fd_sc_hd__and3b_2": 15,
+            "sky130_fd_sc_hd__and4_2": 11,
+            "sky130_fd_sc_hd__and4b_2": 1,
+            "sky130_fd_sc_hd__and4bb_2": 2,
+            "sky130_fd_sc_hd__dfxtp_2": 192,
+            "sky130_fd_sc_hd__inv_2": 91,
+            "sky130_fd_sc_hd__mux2_1": 257,
+            "sky130_fd_sc_hd__mux4_2": 7,
+            "sky130_fd_sc_hd__nand2_2": 272,
+            "sky130_fd_sc_hd__nand2b_2": 54,
+            "sky130_fd_sc_hd__nand3_2": 90,
+            "sky130_fd_sc_hd__nand3b_2": 4,
+            "sky130_fd_sc_hd__nand4_2": 4,
+            "sky130_fd_sc_hd__nand4b_2": 1,
+            "sky130_fd_sc_hd__nor2_2": 279,
+            "sky130_fd_sc_hd__nor3_2": 16,
+            "sky130_fd_sc_hd__nor3b_2": 2,
+            "sky130_fd_sc_hd__o2111a_2": 5,
+            "sky130_fd_sc_hd__o211a_2": 90,
+            "sky130_fd_sc_hd__o211ai_2": 23,
+            "sky130_fd_sc_hd__o21a_2": 65,
+            "sky130_fd_sc_hd__o21ai_2": 152,
+            "sky130_fd_sc_hd__o21ba_2": 12,
+            "sky130_fd_sc_hd__o21bai_2": 21,
+            "sky130_fd_sc_hd__o221a_2": 46,
+            "sky130_fd_sc_hd__o221ai_2": 3,
+            "sky130_fd_sc_hd__o22a_2": 17,
+            "sky130_fd_sc_hd__o22ai_2": 5,
+            "sky130_fd_sc_hd__o2bb2a_2": 34,
+            "sky130_fd_sc_hd__o2bb2ai_2": 3,
+            "sky130_fd_sc_hd__o311a_2": 3,
+            "sky130_fd_sc_hd__o31a_2": 17,
+            "sky130_fd_sc_hd__o31ai_2": 2,
+            "sky130_fd_sc_hd__o32a_2": 1,
+            "sky130_fd_sc_hd__o32ai_2": 1,
+            "sky130_fd_sc_hd__o41a_2": 3,
+            "sky130_fd_sc_hd__or2_2": 144,
+            "sky130_fd_sc_hd__or3_2": 53,
+            "sky130_fd_sc_hd__or3b_2": 29,
+            "sky130_fd_sc_hd__or4_2": 11,
+            "sky130_fd_sc_hd__or4b_2": 3,
+            "sky130_fd_sc_hd__or4bb_2": 1,
+            "sky130_fd_sc_hd__xnor2_2": 207,
+            "sky130_fd_sc_hd__xor2_2": 108
+         }
+      }
+   },
+      "design": {
+         "num_wires":         3289,
+         "num_wire_bits":     3375,
+         "num_pub_wires":     178,
+         "num_pub_wire_bits": 264,
+         "num_ports":         23,
+         "num_port_bits":     109,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         3319,
+         "num_submodules":       0,
+         "area":              33338.224000,
+         "sequential_area":    4083.916800,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a2111o_2": 1,
+            "sky130_fd_sc_hd__a211o_2": 60,
+            "sky130_fd_sc_hd__a211oi_2": 16,
+            "sky130_fd_sc_hd__a21bo_2": 27,
+            "sky130_fd_sc_hd__a21boi_2": 9,
+            "sky130_fd_sc_hd__a21o_2": 202,
+            "sky130_fd_sc_hd__a21oi_2": 136,
+            "sky130_fd_sc_hd__a221o_2": 12,
+            "sky130_fd_sc_hd__a22o_2": 46,
+            "sky130_fd_sc_hd__a22oi_2": 15,
+            "sky130_fd_sc_hd__a2bb2o_2": 30,
+            "sky130_fd_sc_hd__a2bb2oi_2": 1,
+            "sky130_fd_sc_hd__a311o_2": 10,
+            "sky130_fd_sc_hd__a31o_2": 42,
+            "sky130_fd_sc_hd__a31oi_2": 10,
+            "sky130_fd_sc_hd__a32o_2": 6,
+            "sky130_fd_sc_hd__a32oi_2": 1,
+            "sky130_fd_sc_hd__a41o_2": 5,
+            "sky130_fd_sc_hd__and2_2": 149,
+            "sky130_fd_sc_hd__and2b_2": 64,
+            "sky130_fd_sc_hd__and3_2": 120,
+            "sky130_fd_sc_hd__and3b_2": 15,
+            "sky130_fd_sc_hd__and4_2": 11,
+            "sky130_fd_sc_hd__and4b_2": 1,
+            "sky130_fd_sc_hd__and4bb_2": 2,
+            "sky130_fd_sc_hd__dfxtp_2": 192,
+            "sky130_fd_sc_hd__inv_2": 91,
+            "sky130_fd_sc_hd__mux2_1": 257,
+            "sky130_fd_sc_hd__mux4_2": 7,
+            "sky130_fd_sc_hd__nand2_2": 272,
+            "sky130_fd_sc_hd__nand2b_2": 54,
+            "sky130_fd_sc_hd__nand3_2": 90,
+            "sky130_fd_sc_hd__nand3b_2": 4,
+            "sky130_fd_sc_hd__nand4_2": 4,
+            "sky130_fd_sc_hd__nand4b_2": 1,
+            "sky130_fd_sc_hd__nor2_2": 279,
+            "sky130_fd_sc_hd__nor3_2": 16,
+            "sky130_fd_sc_hd__nor3b_2": 2,
+            "sky130_fd_sc_hd__o2111a_2": 5,
+            "sky130_fd_sc_hd__o211a_2": 90,
+            "sky130_fd_sc_hd__o211ai_2": 23,
+            "sky130_fd_sc_hd__o21a_2": 65,
+            "sky130_fd_sc_hd__o21ai_2": 152,
+            "sky130_fd_sc_hd__o21ba_2": 12,
+            "sky130_fd_sc_hd__o21bai_2": 21,
+            "sky130_fd_sc_hd__o221a_2": 46,
+            "sky130_fd_sc_hd__o221ai_2": 3,
+            "sky130_fd_sc_hd__o22a_2": 17,
+            "sky130_fd_sc_hd__o22ai_2": 5,
+            "sky130_fd_sc_hd__o2bb2a_2": 34,
+            "sky130_fd_sc_hd__o2bb2ai_2": 3,
+            "sky130_fd_sc_hd__o311a_2": 3,
+            "sky130_fd_sc_hd__o31a_2": 17,
+            "sky130_fd_sc_hd__o31ai_2": 2,
+            "sky130_fd_sc_hd__o32a_2": 1,
+            "sky130_fd_sc_hd__o32ai_2": 1,
+            "sky130_fd_sc_hd__o41a_2": 3,
+            "sky130_fd_sc_hd__or2_2": 144,
+            "sky130_fd_sc_hd__or3_2": 53,
+            "sky130_fd_sc_hd__or3b_2": 29,
+            "sky130_fd_sc_hd__or4_2": 11,
+            "sky130_fd_sc_hd__or4b_2": 3,
+            "sky130_fd_sc_hd__or4bb_2": 1,
+            "sky130_fd_sc_hd__xnor2_2": 207,
+            "sky130_fd_sc_hd__xor2_2": 108
+         }
+      }
+}
+
+148. Printing statistics.
+
+=== top ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     3289        - wires
+     3375        - wire bits
+      178        - public wires
+      264        - public wire bits
+       23        - ports
+      109        - port bits
+     3319 3.33E+04 cells
+        1   12.512   sky130_fd_sc_hd__a2111o_2
+       60  600.576   sky130_fd_sc_hd__a211o_2
+       16  200.192   sky130_fd_sc_hd__a211oi_2
+       27  270.259   sky130_fd_sc_hd__a21bo_2
+        9  101.347   sky130_fd_sc_hd__a21boi_2
+      202 1.77E+03   sky130_fd_sc_hd__a21o_2
+      136 1.19E+03   sky130_fd_sc_hd__a21oi_2
+       12   135.13   sky130_fd_sc_hd__a221o_2
+       46  460.442   sky130_fd_sc_hd__a22o_2
+       15   187.68   sky130_fd_sc_hd__a22oi_2
+       30  337.824   sky130_fd_sc_hd__a2bb2o_2
+        1   15.014   sky130_fd_sc_hd__a2bb2oi_2
+       10  112.608   sky130_fd_sc_hd__a311o_2
+       42  367.853   sky130_fd_sc_hd__a31o_2
+       10   125.12   sky130_fd_sc_hd__a31oi_2
+        6   67.565   sky130_fd_sc_hd__a32o_2
+        1   16.266   sky130_fd_sc_hd__a32oi_2
+        5   56.304   sky130_fd_sc_hd__a41o_2
+      149 1.12E+03   sky130_fd_sc_hd__and2_2
+       64  560.538   sky130_fd_sc_hd__and2b_2
+      120  900.864   sky130_fd_sc_hd__and3_2
+       15  150.144   sky130_fd_sc_hd__and3b_2
+       11  110.106   sky130_fd_sc_hd__and4_2
+        1   11.261   sky130_fd_sc_hd__and4b_2
+        2   25.024   sky130_fd_sc_hd__and4bb_2
+      192 4.08E+03   sky130_fd_sc_hd__dfxtp_2
+       91  341.578   sky130_fd_sc_hd__inv_2
+      257 2.89E+03   sky130_fd_sc_hd__mux2_1
+        7  157.651   sky130_fd_sc_hd__mux4_2
+      272  1.7E+03   sky130_fd_sc_hd__nand2_2
+       54  472.954   sky130_fd_sc_hd__nand2b_2
+       90  900.864   sky130_fd_sc_hd__nand3_2
+        4   45.043   sky130_fd_sc_hd__nand3b_2
+        4   50.048   sky130_fd_sc_hd__nand4_2
+        1   15.014   sky130_fd_sc_hd__nand4b_2
+      279 1.75E+03   sky130_fd_sc_hd__nor2_2
+       16  160.154   sky130_fd_sc_hd__nor3_2
+        2   25.024   sky130_fd_sc_hd__nor3b_2
+        5    62.56   sky130_fd_sc_hd__o2111a_2
+       90  900.864   sky130_fd_sc_hd__o211a_2
+       23  287.776   sky130_fd_sc_hd__o211ai_2
+       65  569.296   sky130_fd_sc_hd__o21a_2
+      152 1.33E+03   sky130_fd_sc_hd__o21ai_2
+       12  120.115   sky130_fd_sc_hd__o21ba_2
+       21  236.477   sky130_fd_sc_hd__o21bai_2
+       46  517.997   sky130_fd_sc_hd__o221a_2
+        3   45.043   sky130_fd_sc_hd__o221ai_2
+       17  170.163   sky130_fd_sc_hd__o22a_2
+        5    62.56   sky130_fd_sc_hd__o22ai_2
+       34  382.867   sky130_fd_sc_hd__o2bb2a_2
+        3   45.043   sky130_fd_sc_hd__o2bb2ai_2
+        3   33.782   sky130_fd_sc_hd__o311a_2
+       17  170.163   sky130_fd_sc_hd__o31a_2
+        2   25.024   sky130_fd_sc_hd__o31ai_2
+        1   11.261   sky130_fd_sc_hd__o32a_2
+        1   16.266   sky130_fd_sc_hd__o32ai_2
+        3   37.536   sky130_fd_sc_hd__o41a_2
+      144  900.864   sky130_fd_sc_hd__or2_2
+       53  397.882   sky130_fd_sc_hd__or3_2
+       29  253.994   sky130_fd_sc_hd__or3b_2
+       11   96.342   sky130_fd_sc_hd__or4_2
+        3   30.029   sky130_fd_sc_hd__or4b_2
+        1   12.512   sky130_fd_sc_hd__or4bb_2
+      207 3.37E+03   sky130_fd_sc_hd__xnor2_2
+      108 1.76E+03   sky130_fd_sc_hd__xor2_2
+
+   Chip area for module '\top': 33338.224000
+     of which used for sequential elements: 4083.916800 (12.25%)
+
+149. Executing Verilog backend.
+Dumping module `\top'.
+
+150. Executing JSON backend.

@@ -1,0 +1,1 @@
+openroad -exit -no_splash -metrics /home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/43-openroad-stamidpnr-3/or_metrics_out.json /nix/store/77wvcpiq8m6hkbp0bl6hdimqfagqqz3x-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/openroad/sta/corner.tcl

@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/minh-bui/Desktop/doan2/pnr/runs/RUN_2026-12-15_18-27-22/tmp/0f837ace49b24032a16a46356c2b66d1.bb.v"
