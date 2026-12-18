@@ -1,4 +1,4 @@
-# Compress / Decompress cho hệ số đa thức (Q = 3329)
+# Decompress cho hệ số đa thức (Q = 3329)
 
 Dự án gồm **mô hình tham chiếu bằng Python**, **RTL SystemVerilog** và **testbench** cho hai phép toán `Compress` / `Decompress` trên hệ số modulo `Q = 3329` (dạng thường dùng trong các sơ đồ mật mã lattice như ML-KEM/Kyber), với `d ∈ {1, 4, 10}`.
 
